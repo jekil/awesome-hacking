@@ -4,9 +4,6 @@
 [submodule "Reverse Engineering/peda"]
 	path = Reverse Engineering/Debuggers/peda
 	url = https://github.com/longld/peda.git
-[submodule "Reverse Engineering/plasma"]
-	path = Reverse Engineering/Disassemblers and Decompilers/plasma
-	url = https://github.com/joelpx/plasma.git
 [submodule "Reverse Engineering/medusa"]
 	path = Reverse Engineering/Disassemblers and Decompilers/medusa
 	url = https://github.com/wisk/medusa.git
@@ -16,18 +13,12 @@
 [submodule "Reverse Engineering/x64dbg"]
 	path = Reverse Engineering/Debuggers/x64dbg
 	url = https://github.com/x64dbg/x64dbg.git
-[submodule "Network/Sniffer/moloch"]
-	path = Network/Capture/moloch
-	url = https://github.com/aol/moloch
 [submodule "Network/Sniffer/OpenFPC"]
 	path = Network/Capture/OpenFPC
 	url = https://github.com/leonward/OpenFPC.git
 [submodule "Network/Sniffer/PF_RING"]
 	path = Network/Capture/PF_RING
 	url = https://github.com/ntop/PF_RING.git
-[submodule "Pentration Testing/Exploits/exploit-database"]
-	path = Penetration Testing/Exploits/exploit-database
-	url = https://github.com/offensive-security/exploit-database.git
 [submodule "Pentration Testing/Fuzzing/Zulu"]
 	path = Penetration Testing/Fuzzing/Zulu
 	url = https://github.com/nccgroup/Zulu.git
@@ -70,9 +61,6 @@
 [submodule "Cryptography/xortool"]
 	path = Cryptography/xortool
 	url = https://github.com/hellman/xortool.git
-[submodule "Pentration Testing/Password Cracking/JohnTheRipper"]
-	path = Penetration Testing/Password Cracking/JohnTheRipper
-	url = https://github.com/magnumripper/JohnTheRipper.git
 [submodule "Forensics/File Forensics/autopsy"]
 	path = Forensics/Disk and File/autopsy
 	url = https://github.com/sleuthkit/autopsy.git
@@ -106,9 +94,6 @@
 [submodule "Pentration Testing/Web/wpscan"]
 	path = Penetration Testing/Web/wpscan
 	url = https://github.com/wpscanteam/wpscan.git
-[submodule "Pentration Testing/Training/DVWA"]
-	path = Training and Labs/Vulnerable Applications/DVWA
-	url = https://github.com/ethicalhack3r/DVWA.git
 [submodule "Docker/vaas-cve-2014-6271"]
 	path = Training and Labs/Vulnerable Applications/vaas-cve-2014-6271
 	url = https://github.com/hmlio/vaas-cve-2014-6271.git
@@ -223,18 +208,12 @@
 [submodule "Pentration Testing/Post Exploitation/Fireaway"]
 	path = Penetration Testing/Post Exploitation/Fireaway
 	url = https://github.com/tcstool/Fireaway.git
-[submodule "Pentration Testing/Web/NoSQLMap"]
-	path = Penetration Testing/Web/NoSQLMap
-	url = https://github.com/tcstool/NoSQLMap.git
 [submodule "Malware/Ops/malboxes"]
 	path = Malware Analysis/Lab/malboxes
 	url = https://github.com/GoSecure/malboxes.git
 [submodule "Security/Endpoint Security/duckhunt"]
 	path = Defensive Security/Endpoint Detection/duckhunt
 	url = https://github.com/pmsosa/duckhunt.git
-[submodule "Pentration Testing/Training/RopeyTasks"]
-	path = Training and Labs/Vulnerable Applications/RopeyTasks
-	url = https://github.com/continuumsecurity/RopeyTasks.git
 [submodule "Pentration Testing/Web/liffy"]
 	path = Penetration Testing/Web/liffy
 	url = https://github.com/hvqzao/liffy.git
@@ -250,9 +229,6 @@
 [submodule "Pentration Testing/Web/WhatWeb"]
 	path = Penetration Testing/Web/WhatWeb
 	url = https://github.com/urbanadventurer/WhatWeb.git
-[submodule "Pentration Testing/Web/joomscan"]
-	path = Penetration Testing/Web/joomscan
-	url = https://github.com/rezasp/joomscan.git
 [submodule "Reverse Engineering/coda"]
 	path = Reverse Engineering/Debuggers/coda
 	url = https://github.com/npamnani/coda.git
@@ -265,18 +241,6 @@
 [submodule "Reverse Engineering/toolbag"]
 	path = Reverse Engineering/Plugins/toolbag
 	url = https://github.com/aaronportnoy/toolbag.git
-[submodule "Malware/Ops/flare-fakenet-ng"]
-	path = Malware Analysis/Lab/flare-fakenet-ng
-	url = https://github.com/fireeye/flare-fakenet-ng.git
-[submodule "Malware/Static Analysis/flare-floss"]
-	path = Malware Analysis/Static Analysis/flare-floss
-	url = https://github.com/fireeye/flare-floss.git
-[submodule "Reverse Engineering/flare-ida"]
-	path = Reverse Engineering/Plugins/flare-ida
-	url = https://github.com/fireeye/flare-ida.git
-[submodule "Reverse Engineering/flare-bytecode_graph"]
-	path = Reverse Engineering/Bytecode and Mobile/flare-bytecode_graph
-	url = https://github.com/fireeye/flare-bytecode_graph.git
 [submodule "Pentration Testing/Mobile/Introspy-iOS"]
 	path = Penetration Testing/Mobile/Introspy-iOS
 	url = https://github.com/iSECPartners/Introspy-iOS.git
@@ -298,9 +262,6 @@
 [submodule "Reverse Engineering/ida-patcher"]
 	path = Reverse Engineering/Plugins/ida-patcher
 	url = https://github.com/iphelix/ida-patcher.git
-[submodule "Network/Analysis/bro"]
-	path = Network/IDS and Monitoring/bro
-	url = https://github.com/bro/bro.git
 [submodule "Pentration Testing/Exploiting/PowerSploit"]
 	path = Penetration Testing/Post Exploitation/PowerSploit
 	url = https://github.com/PowerShellMafia/PowerSploit.git
@@ -319,18 +280,9 @@
 [submodule "Library/Python/pypcap"]
 	path = Network/Capture/pypcap
 	url = https://github.com/dugsong/pypcap.git
-[submodule "Library/Python/pcapy"]
-	path = Network/Capture/pcapy
-	url = https://github.com/CoreSecurity/pcapy.git
-[submodule "Library/C/libdnet"]
-	path = Network/Packet Crafting/libdnet
-	url = https://github.com/dugsong/libdnet.git
 [submodule "Library/Python/dpkt"]
 	path = Network/Packet Crafting/dpkt
 	url = https://github.com/kbandla/dpkt.git
-[submodule "Pentration Testing/Info Gathering/knock"]
-	path = Penetration Testing/Reconnaissance/knock
-	url = https://github.com/guelfoweb/knock.git
 [submodule "Pentration Testing/Info Gathering/subbrute"]
 	path = Penetration Testing/Reconnaissance/subbrute
 	url = https://github.com/TheRook/subbrute.git
@@ -364,9 +316,6 @@
 [submodule "Reverse Engineering/pyew"]
 	path = Reverse Engineering/Disassemblers and Decompilers/pyew
 	url = https://github.com/joxeankoret/pyew.git
-[submodule "Library/Java/libsignal-service-java"]
-	path = Privacy and Anonymity/libsignal-service-java
-	url = https://github.com/WhisperSystems/libsignal-service-java.git
 [submodule "Security/securedrop"]
 	path = Privacy and Anonymity/securedrop
 	url = https://github.com/freedomofpress/securedrop.git
@@ -382,27 +331,18 @@
 [submodule "Pentration Testing/Exploiting/evilgrade"]
 	path = Penetration Testing/MITM/evilgrade
 	url = https://github.com/infobyte/evilgrade.git
-[submodule "Malware/Source Code/Carberp"]
-	path = Malware Analysis/Samples and Source Code/Carberp
-	url = https://github.com/hzeroo/Carberp.git
 [submodule "Malware/Source Code/Mirai-Source-Code"]
 	path = Malware Analysis/Samples and Source Code/Mirai-Source-Code
 	url = https://github.com/jgamblin/Mirai-Source-Code.git
 [submodule "Pentration Testing/Post Exploitation/iodine"]
 	path = Penetration Testing/Tunneling and Exfiltration/iodine
 	url = https://github.com/yarrick/iodine.git
-[submodule "Pentration Testing/Info Gathering/ivre"]
-	path = Penetration Testing/Reconnaissance/ivre
-	url = https://github.com/cea-sec/ivre.git
 [submodule "Network/Sniffer/justniffer"]
 	path = Network/Capture/justniffer
 	url = https://github.com/onotelli/justniffer.git
 [submodule "Network/Sniffer/cloud-pcap"]
 	path = Network/Capture/cloud-pcap
 	url = https://github.com/thepacketgeek/cloud-pcap.git
-[submodule "Network/Sniffer/WebPcap"]
-	path = Network/Capture/WebPcap
-	url = https://github.com/sparrowprince/WebPcap.git
 [submodule "Pentration Testing/Reporting/faraday"]
 	path = Penetration Testing/Reporting/faraday
 	url = https://github.com/infobyte/faraday.git
@@ -412,15 +352,6 @@
 [submodule "Pentration Testing/MITM/Responder"]
 	path = Penetration Testing/Active Directory/Responder
 	url = https://github.com/SpiderLabs/Responder.git
-[submodule "Pentration Testing/Exploiting/Windows-Exploit-Suggester"]
-	path = Penetration Testing/Privilege Escalation/Windows-Exploit-Suggester
-	url = https://github.com/GDSSecurity/Windows-Exploit-Suggester.git
-[submodule "Pentration Testing/Exploiting/Linux_Exploit_Suggester"]
-	path = Penetration Testing/Privilege Escalation/Linux_Exploit_Suggester
-	url = https://github.com/PenturaLabs/Linux_Exploit_Suggester.git
-[submodule "Pentration Testing/Post Exploitation/Empire"]
-	path = Penetration Testing/Command and Control/Empire
-	url = https://github.com/adaptivethreat/Empire.git
 [submodule "Pentration Testing/DoS/LOIC"]
 	path = Penetration Testing/DoS/LOIC
 	url = https://github.com/NewEraCracker/LOIC.git
@@ -439,9 +370,6 @@
 [submodule "Pentration Testing/Exploits/ruby-advisory-db"]
 	path = Code Auditing/Supply Chain/ruby-advisory-db
 	url = https://github.com/rubysec/ruby-advisory-db.git
-[submodule "Library/Ruby/secureheaders"]
-	path = Defensive Security/Hardening and Auditing/secureheaders
-	url = https://github.com/twitter/secureheaders.git
 [submodule "Intelligence/rt2jira"]
 	path = Forensics/Incident Response/rt2jira
 	url = https://github.com/fireeye/rt2jira.git
@@ -451,21 +379,12 @@
 [submodule "Social Engineering/Framework/social-engineer-toolkit"]
 	path = Social Engineering/social-engineer-toolkit
 	url = https://github.com/trustedsec/social-engineer-toolkit.git
-[submodule "Pentration Testing/Port Scanning/ipscan"]
-	path = Penetration Testing/Reconnaissance/ipscan
-	url = https://github.com/angryziber/ipscan.git
 [submodule "Network/Analysis/sguil"]
 	path = Network/IDS and Monitoring/sguil
 	url = https://github.com/bammv/sguil.git
 [submodule "Reverse Engineering/distorm"]
 	path = Reverse Engineering/Disassemblers and Decompilers/distorm
 	url = https://github.com/gdabah/distorm.git
-[submodule "Library/Python/python-ptrace"]
-	path = Reverse Engineering/Debuggers/python-ptrace
-	url = https://github.com/haypo/python-ptrace.git
-[submodule "Reverse Engineering/capstone"]
-	path = Reverse Engineering/Disassemblers and Decompilers/capstone
-	url = https://github.com/aquynh/capstone.git
 [submodule "Library/Python/pybfd"]
 	path = Reverse Engineering/Binary Analysis/pybfd
 	url = https://github.com/Groundworkstech/pybfd.git
@@ -484,9 +403,6 @@
 [submodule "Forensics/Memory Forensics/rekall"]
 	path = Forensics/Memory Forensics/rekall
 	url = https://github.com/google/rekall.git
-[submodule "Library/Python/PyPDF2"]
-	path = Malware Analysis/Static Analysis/PyPDF2
-	url = https://github.com/mstamy2/PyPDF2.git
 [submodule "Malware/Static Analysis/pdfminer"]
 	path = Malware Analysis/Static Analysis/pdfminer
 	url = https://github.com/euske/pdfminer.git
@@ -508,9 +424,6 @@
 [submodule "Malware/Honeypot/glutton"]
 	path = Honeypot/Network Services/glutton
 	url = https://github.com/mushorg/glutton.git
-[submodule "Pentration Testing/Web/Scout2"]
-	path = Penetration Testing/Cloud and Containers/Scout2
-	url = https://github.com/nccgroup/Scout2.git
 [submodule "Pentration Testing/DoS/ufonet"]
 	path = Penetration Testing/DoS/ufonet
 	url = https://github.com/epsylon/ufonet.git
@@ -568,18 +481,12 @@
 [submodule "Reverse Engineering/unicorn"]
 	path = Reverse Engineering/Emulation and Instrumentation/unicorn
 	url = https://github.com/unicorn-engine/unicorn.git
-[submodule "Pentration Testing/Exploiting/routersploit"]
-	path = Penetration Testing/Exploit Development/routersploit
-	url = https://github.com/reverse-shell/routersploit.git
 [submodule "Reverse Engineering/fibratus"]
 	path = Reverse Engineering/Emulation and Instrumentation/fibratus
 	url = https://github.com/rabbitstack/fibratus.git
 [submodule "Social Engineering/Harvester/github-dorks"]
 	path = Code Auditing/Secrets/github-dorks
 	url = https://github.com/techgaun/github-dorks.git
-[submodule "Pentration Testing/Exploiting/spoodle"]
-	path = Penetration Testing/Vulnerability Scanning/spoodle
-	url = https://github.com/vjex/spoodle.git
 [submodule "Reverse Engineering/chipsec"]
 	path = Reverse Engineering/Firmware/chipsec
 	url = https://github.com/chipsec/chipsec.git
@@ -604,18 +511,12 @@
 [submodule "Malware/Static Analysis/smalisca"]
 	path = Reverse Engineering/Bytecode and Mobile/smalisca
 	url = https://github.com/dorneanu/smalisca.git
-[submodule "Security/Privacy/nipe"]
-	path = Privacy and Anonymity/nipe
-	url = https://github.com/GouveaHeitor/nipe.git
 [submodule "Pentration Testing/Training/dont_panic"]
 	path = Training and Labs/Vulnerable Applications/dont_panic
 	url = https://github.com/antire-book/dont_panic.git
 [submodule "Malware/Honeypot/spamscope"]
 	path = Honeypot/Platforms and Analysis/spamscope
 	url = https://github.com/SpamScope/spamscope.git
-[submodule "Malware/Static Analysis/CFGScanDroid"]
-	path = Malware Analysis/Static Analysis/CFGScanDroid
-	url = https://github.com/douggard/CFGScanDroid.git
 [submodule "Malware/Static Analysis/maldrolyzer"]
 	path = Malware Analysis/Static Analysis/maldrolyzer
 	url = https://github.com/maldroid/maldrolyzer.git
@@ -637,9 +538,6 @@
 [submodule "Malware/Static Analysis/Inspeckage"]
 	path = Malware Analysis/Dynamic Analysis/Inspeckage
 	url = https://github.com/ac-pm/Inspeckage.git
-[submodule "Malware/Dynamic Analysis/DECAF"]
-	path = Reverse Engineering/Emulation and Instrumentation/DECAF
-	url = https://github.com/sycurelab/DECAF.git
 [submodule "Malware/Dynamic Analysis/cuckoo-droid"]
 	path = Malware Analysis/Dynamic Analysis/cuckoo-droid
 	url = https://github.com/idanr1986/cuckoo-droid.git
@@ -670,9 +568,6 @@
 [submodule "Pentration Testing/Mobile/AFE"]
 	path = Penetration Testing/Mobile/AFE
 	url = https://github.com/appknox/AFE.git
-[submodule "Pentration Testing/Mobile/drozer"]
-	path = Penetration Testing/Mobile/drozer
-	url = https://github.com/mwrlabs/drozer.git
 [submodule "Reverse Engineering/enjarify"]
 	path = Reverse Engineering/Bytecode and Mobile/enjarify
 	url = https://github.com/google/enjarify.git
@@ -745,9 +640,6 @@
 [submodule "Pentration Testing/Training/DVWS"]
 	path = Training and Labs/Vulnerable Applications/DVWS
 	url = https://github.com/interference-security/DVWS.git
-[submodule "Pentration Testing/Info Gathering/truffleHog"]
-	path = Code Auditing/Secrets/truffleHog
-	url = https://github.com/dxa4481/truffleHog.git
 [submodule "Pentration Testing/Exploits/chakra-2016-11"]
 	path = Penetration Testing/Exploits/chakra-2016-11
 	url = https://github.com/theori-io/chakra-2016-11.git
@@ -760,18 +652,9 @@
 [submodule "Pentration Testing/Exploiting/rupture"]
 	path = Penetration Testing/TLS/rupture
 	url = https://github.com/dionyziz/rupture.git
-[submodule "CTF Tools/CTFd"]
-	path = Training and Labs/CTF Platforms/CTFd
-	url = https://github.com/isislab/CTFd.git
-[submodule "CTF Tools/fbctf"]
-	path = Training and Labs/CTF Platforms/fbctf
-	url = https://github.com/facebook/fbctf.git
 [submodule "CTF Tools/mellivora"]
 	path = Training and Labs/CTF Platforms/mellivora
 	url = https://github.com/Nakiami/mellivora.git
-[submodule "CTF Tools/NightShade"]
-	path = Training and Labs/CTF Platforms/NightShade
-	url = https://github.com/UnrealAkama/NightShade.git
 [submodule "CTF Tools/scorebot"]
 	path = Training and Labs/CTF Platforms/scorebot
 	url = https://github.com/legitbs/scorebot.git
@@ -784,9 +667,6 @@
 [submodule "Pentration Testing/Exploiting/dllinjector"]
 	path = Penetration Testing/Post Exploitation/dllinjector
 	url = https://github.com/OpenSecurityResearch/dllinjector.git
-[submodule "Reverse Engineering/qira"]
-	path = Reverse Engineering/Emulation and Instrumentation/qira
-	url = https://github.com/BinaryAnalysisPlatform/qira.git
 [submodule "Pentration Testing/Exploiting/ROPgadget"]
 	path = Penetration Testing/Exploit Development/ROPgadget
 	url = https://github.com/JonathanSalwan/ROPgadget.git
@@ -802,15 +682,9 @@
 [submodule "Reverse Engineering/barf-project"]
 	path = Reverse Engineering/Binary Analysis/barf-project
 	url = https://github.com/programa-stic/barf-project.git
-[submodule "Reverse Engineering/binwalk"]
-	path = Reverse Engineering/Firmware/binwalk
-	url = https://github.com/devttys0/binwalk.git
 [submodule "Reverse Engineering/boomerang"]
 	path = Reverse Engineering/Disassemblers and Decompilers/boomerang
 	url = https://github.com/BoomerangDecompiler/boomerang.git
-[submodule "Reverse Engineering/ctf_import"]
-	path = Reverse Engineering/Binary Analysis/ctf_import
-	url = https://github.com/docileninja/ctf_import.git
 [submodule "Reverse Engineering/gef"]
 	path = Reverse Engineering/Debuggers/gef
 	url = https://github.com/hugsy/gef.git
@@ -916,9 +790,6 @@
 [submodule "Malware/Honeypot/thug"]
 	path = Honeypot/Honeyclients/thug
 	url = https://github.com/buffer/thug.git
-[submodule "Malware/Source Code/Zeus"]
-	path = Malware Analysis/Samples and Source Code/Zeus
-	url = https://github.com/Visgean/Zeus.git
 [submodule "Reverse Engineering/r2msdn"]
 	path = Reverse Engineering/Plugins/r2msdn
 	url = https://github.com/newlog/r2msdn.git
@@ -946,9 +817,6 @@
 [submodule "Pentration Testing/Info Gathering/SecLists"]
 	path = Penetration Testing/Fuzzing/SecLists
 	url = https://github.com/danielmiessler/SecLists.git
-[submodule "Forensics/File Forensics/osxcollector"]
-	path = Forensics/Disk and File/osxcollector
-	url = https://github.com/Yelp/osxcollector.git
 [submodule "Malware/Dynamic Analysis/wscript"]
 	path = Malware Analysis/Dynamic Analysis/wscript
 	url = https://github.com/mrpapercut/wscript.git
@@ -958,9 +826,6 @@
 [submodule "Security/Cloud Security/azucar"]
 	path = Defensive Security/Cloud Security/azucar
 	url = https://github.com/nccgroup/azucar.git
-[submodule "Pentration Testing/Exploiting/shellen"]
-	path = Penetration Testing/Exploit Development/shellen
-	url = https://github.com/merrychap/shellen.git
 [submodule "Malware/Dynamic Analysis/uitkyk"]
 	path = Malware Analysis/Dynamic Analysis/uitkyk
 	url = https://github.com/brompwnie/uitkyk.git
@@ -988,9 +853,6 @@
 [submodule "Pentration Testing/Post Exploitation/GetVulnerableGPO"]
 	path = Penetration Testing/Active Directory/GetVulnerableGPO
 	url = https://github.com/gpoguy/GetVulnerableGPO.git
-[submodule "Malware/Ops/al-khaser"]
-	path = Malware Analysis/Lab/al-khaser
-	url = https://github.com/LordNoteworthy/al-khaser.git
 [submodule "Pentration Testing/Port Scanning/watchdog"]
 	path = Penetration Testing/Vulnerability Scanning/watchdog
 	url = https://github.com/flipkart-incubator/watchdog.git
@@ -1012,18 +874,9 @@
 [submodule "Pentration Testing/Post Exploitation/TheFatRat"]
 	path = Penetration Testing/Payloads/TheFatRat
 	url = https://github.com/Exploit-install/TheFatRat.git
-[submodule "Pentration Testing/Post Exploitation/poet"]
-	path = Penetration Testing/Command and Control/poet
-	url = https://github.com/mossberg/poet.git
-[submodule "Pentration Testing/Post Exploitation/mimikittenz"]
-	path = Penetration Testing/Credential Access/mimikittenz
-	url = https://github.com/putterpanda/mimikittenz.git
 [submodule "Pentration Testing/Post Exploitation/CrackMapExec"]
 	path = Penetration Testing/Active Directory/CrackMapExec
 	url = https://github.com/byt3bl33d3r/CrackMapExec.git
-[submodule "Pentration Testing/Post Exploitation/enumdb"]
-	path = Penetration Testing/Post Exploitation/enumdb
-	url = https://github.com/m8r0wn/enumdb.git
 [submodule "Pentration Testing/Post Exploitation/RemoteRecon"]
 	path = Penetration Testing/Post Exploitation/RemoteRecon
 	url = https://github.com/xorrior/RemoteRecon.git
@@ -1045,12 +898,6 @@
 [submodule "Pentration Testing/Post Exploitation/DBC2"]
 	path = Penetration Testing/Command and Control/DBC2
 	url = https://github.com/Arno0x/DBC2.git
-[submodule "Security/Endpoint Security/hardentools"]
-	path = Defensive Security/Hardening and Auditing/hardentools
-	url = https://github.com/securitywithoutborders/hardentools.git
-[submodule "Security/Privacy/goSecure"]
-	path = Privacy and Anonymity/goSecure
-	url = https://github.com/iadgov/goSecure.git
 [submodule "Security/Endpoint Security/osx-config-check"]
 	path = Defensive Security/Hardening and Auditing/osx-config-check
 	url = https://github.com/kristovatlas/osx-config-check.git
@@ -1081,9 +928,6 @@
 [submodule "Library/Python/amodem"]
 	path = Hardware Hacking/amodem
 	url = https://github.com/romanz/amodem.git
-[submodule "Pentration Testing/Info Gathering/subfinder"]
-	path = Penetration Testing/Reconnaissance/subfinder
-	url = https://github.com/subfinder/subfinder.git
 [submodule "Pentration Testing/Info Gathering/VHostScan"]
 	path = Penetration Testing/Reconnaissance/VHostScan
 	url = https://github.com/codingo/VHostScan.git
@@ -1117,9 +961,6 @@
 [submodule "Pentration Testing/Post Exploitation/pypykatz"]
 	path = Penetration Testing/Credential Access/pypykatz
 	url = https://github.com/skelsec/pypykatz.git
-[submodule "Reverse Engineering/idawasm"]
-	path = Reverse Engineering/Plugins/idawasm
-	url = https://github.com/fireeye/idawasm.git
 [submodule "Pentration Testing/Password Cracking/hashcrack"]
 	path = Penetration Testing/Password Cracking/hashcrack
 	url = https://github.com/nccgroup/hashcrack.git
@@ -1135,9 +976,6 @@
 [submodule "Malware/Honeypot/hassh"]
 	path = Honeypot/Platforms and Analysis/hassh
 	url = https://github.com/salesforce/hassh.git
-[submodule "Malware/Ops/flare-vm"]
-	path = Distributions/flare-vm
-	url = https://github.com/fireeye/flare-vm.git
 [submodule "Malware/Source Code/BlackHole"]
 	path = Malware Analysis/Samples and Source Code/BlackHole
 	url = https://github.com/hussein-aitlahcen/BlackHole.git
@@ -1171,9 +1009,6 @@
 [submodule "Pentration Testing/Wireless/wifiphisher"]
 	path = Penetration Testing/Wireless/wifiphisher
 	url = https://github.com/wifiphisher/wifiphisher.git
-[submodule "Pentration Testing/Post Exploitation/DNSlivery"]
-	path = Penetration Testing/Tunneling and Exfiltration/DNSlivery
-	url = https://github.com/no0be/DNSlivery.git
 [submodule "Pentration Testing/Fuzzing/winafl"]
 	path = Penetration Testing/Fuzzing/winafl
 	url = https://github.com/googleprojectzero/winafl.git
@@ -1297,9 +1132,6 @@
 [submodule "Security/Privacy/toriptables2"]
 	path = Privacy and Anonymity/toriptables2
 	url = https://github.com/ruped24/toriptables2.git
-[submodule "Malware/Dynamic Analysis/LiSa"]
-	path = Malware Analysis/Dynamic Analysis/LiSa
-	url = https://github.com/danieluhricek/LiSa.git
 [submodule "CTF Tools/librectf"]
 	path = Training and Labs/CTF Platforms/librectf
 	url = https://github.com/easyctf/librectf.git
@@ -1312,9 +1144,6 @@
 [submodule "Malware/Ops/pafish"]
 	path = Malware Analysis/Lab/pafish
 	url = https://github.com/a0rtega/pafish.git
-[submodule "Penetration Testing/Exploiting/linux-exploit-suggester"]
-	path = Penetration Testing/Privilege Escalation/linux-exploit-suggester
-	url = https://github.com/mzet-/linux-exploit-suggester.git
 [submodule "Penetration Testing/Web/argumentinjectionhammer"]
 	path = Penetration Testing/Web/argumentinjectionhammer
 	url = https://github.com/nccgroup/argumentinjectionhammer.git
@@ -1327,27 +1156,15 @@
 [submodule "Penetration Testing/Fuzzing/Eclipser"]
 	path = Penetration Testing/Fuzzing/Eclipser
 	url = https://github.com/SoftSec-KAIST/Eclipser.git
-[submodule "Penetration Testing/Info Gathering/commando-vm"]
-	path = Distributions/commando-vm
-	url = https://github.com/fireeye/commando-vm.git
 [submodule "Penetration Testing/Training/hackazon"]
 	path = Training and Labs/Vulnerable Applications/hackazon
 	url = https://github.com/rapid7/hackazon.git
 [submodule "Penetration Testing/Training/xvwa"]
 	path = Training and Labs/Vulnerable Applications/xvwa
 	url = https://github.com/s4n7h0/xvwa.git
-[submodule "Penetration Testing/Reporting/cartography"]
-	path = Defensive Security/Cloud Security/cartography
-	url = https://github.com/lyft/cartography.git
 [submodule "Penetration Testing/Web/relative-url-extractor"]
 	path = Penetration Testing/Web/relative-url-extractor
 	url = https://github.com/jobertabma/relative-url-extractor.git
-[submodule "Penetration Testing/Info Gathering/EyeWitness"]
-	path = Penetration Testing/Reconnaissance/EyeWitness
-	url = https://github.com/FortyNorthSecurity/EyeWitness.git
-[submodule "Reverse Engineering/radare2-bindings"]
-	path = Reverse Engineering/Disassemblers and Decompilers/radare2-bindings
-	url = https://github.com/radare/radare2-bindings.git
 [submodule "Penetration Testing/Fuzzing/razzer"]
 	path = Penetration Testing/Fuzzing/razzer
 	url = https://github.com/compsec-snu/razzer.git
@@ -1372,12 +1189,6 @@
 [submodule "Intelligence/shodan-seeker"]
 	path = OSINT/shodan-seeker
 	url = https://github.com/laincode/shodan-seeker.git
-[submodule "Penetration Testing/Exploits/qemu-vm-escape"]
-	path = Penetration Testing/Exploits/qemu-vm-escape
-	url = https://github.com/Kira-cxy/qemu-vm-escape.git
-[submodule "Network/Sniffer/openli"]
-	path = Network/Capture/openli
-	url = https://github.com/wanduow/openli.git
 [submodule "Penetration Testing/Mobile/Keychain-Dumper"]
 	path = Penetration Testing/Mobile/Keychain-Dumper
 	url = https://github.com/ptoomey3/Keychain-Dumper.git
@@ -1405,9 +1216,6 @@
 [submodule "Security/Cloud Security/hammer"]
 	path = Defensive Security/Cloud Security/hammer
 	url = https://github.com/dowjones/hammer.git
-[submodule "Reverse Engineering/protobuf-inspector"]
-	path = Reverse Engineering/Binary Analysis/protobuf-inspector
-	url = https://github.com/jmendeth/protobuf-inspector.git
 [submodule "Reverse Engineering/minhook"]
 	path = Reverse Engineering/Emulation and Instrumentation/minhook
 	url = https://github.com/TsudaKageyu/minhook.git
@@ -1423,9 +1231,6 @@
 [submodule "Penetration Testing/Exploiting/unicorn"]
 	path = Penetration Testing/Payloads/unicorn
 	url = https://github.com/trustedsec/unicorn.git
-[submodule "Penetration Testing/Post Exploitation/WEASEL"]
-	path = Penetration Testing/Command and Control/WEASEL
-	url = https://github.com/facebookincubator/WEASEL.git
 [submodule "Penetration Testing/Wireless/airgeddon"]
 	path = Penetration Testing/Wireless/airgeddon
 	url = https://github.com/v1s1t0r1sh3r3/airgeddon.git
@@ -1456,9 +1261,6 @@
 [submodule "Malware/Ops/hidden"]
 	path = Malware Analysis/Lab/hidden
 	url = https://github.com/JKornev/hidden.git
-[submodule "Intelligence/IntelOwl"]
-	path = Threat Intelligence/IntelOwl
-	url = https://github.com/certego/IntelOwl.git
 [submodule "Penetration Testing/Exploiting/ysoserial.net"]
 	path = Penetration Testing/Payloads/ysoserial.net
 	url = https://github.com/pwntester/ysoserial.net.git
@@ -1468,9 +1270,6 @@
 [submodule "Forensics/Mobile/whatsapp-media-decrypt"]
 	path = Forensics/Mobile/whatsapp-media-decrypt
 	url = https://github.com/ddz/whatsapp-media-decrypt.git
-[submodule "Penetration Testing/Exploits/BlueGate"]
-	path = Penetration Testing/Exploits/BlueGate
-	url = https://github.com/ollypwn/BlueGate.git
 [submodule "Penetration Testing/Exploits/desharialize"]
 	path = Penetration Testing/Exploits/desharialize
 	url = https://github.com/Voulnet/desharialize.git
@@ -1519,9 +1318,6 @@
 [submodule "Reverse Engineering/pwndbg"]
 	path = Reverse Engineering/Debuggers/pwndbg
 	url = https://github.com/pwndbg/pwndbg.git
-[submodule "Penetration Testing/Fuzzing/AFLplusplus"]
-	path = Penetration Testing/Fuzzing/AFLplusplus
-	url = https://github.com/vanhauser-thc/AFLplusplus.git
 [submodule "Penetration Testing/Fuzzing/driller"]
 	path = Penetration Testing/Fuzzing/driller
 	url = https://github.com/shellphish/driller.git
@@ -1570,18 +1366,12 @@
 [submodule "Penetration Testing/Exploiting/BugId"]
 	path = Penetration Testing/Fuzzing/BugId
 	url = https://github.com/SkyLined/BugId.git
-[submodule "Penetration Testing/Wireless/WiFiDuck"]
-	path = Penetration Testing/Wireless/WiFiDuck
-	url = https://github.com/spacehuhn/WiFiDuck.git
 [submodule "Penetration Testing/Training/BadBlood"]
 	path = Training and Labs/Lab Builders/BadBlood
 	url = https://github.com/davidprowe/BadBlood.git
 [submodule "Penetration Testing/Post Exploitation/Ghost-In-The-Logs"]
 	path = Penetration Testing/Evasion/Ghost-In-The-Logs
 	url = https://github.com/bats3c/Ghost-In-The-Logs.git
-[submodule "Social Engineering/Phishing/BlackPhish"]
-	path = Social Engineering/BlackPhish
-	url = https://github.com/iinc0gnit0/BlackPhish.git
 [submodule "Penetration Testing/Web/blackboxprotobuf"]
 	path = Penetration Testing/Web/blackboxprotobuf
 	url = https://github.com/nccgroup/blackboxprotobuf.git
@@ -1648,9 +1438,6 @@
 [submodule "Penetration Testing/Post Exploitation/SocksOverRDP"]
 	path = Penetration Testing/Tunneling and Exfiltration/SocksOverRDP
 	url = https://github.com/nccgroup/SocksOverRDP.git
-[submodule "Reverse Engineering/SimplifyGraph"]
-	path = Reverse Engineering/Plugins/SimplifyGraph
-	url = https://github.com/fireeye/SimplifyGraph.git
 [submodule "Reverse Engineering/granary"]
 	path = Reverse Engineering/Emulation and Instrumentation/granary
 	url = https://github.com/Granary/granary.git
@@ -1696,9 +1483,6 @@
 [submodule "Malware/Honeypot/django-admin-honeypot"]
 	path = Honeypot/Web Applications/django-admin-honeypot
 	url = https://github.com/dmpayton/django-admin-honeypot.git
-[submodule "Malware/Honeypot/tpotce"]
-	path = Honeypot/Platforms and Analysis/tpotce
-	url = https://github.com/dtag-dev-sec/tpotce.git
 [submodule "Social Engineering/Harvester/spiderfoot"]
 	path = OSINT/spiderfoot
 	url = https://github.com/smicallef/spiderfoot.git
@@ -1720,9 +1504,6 @@
 [submodule "Penetration Testing/Exploiting/meterssh"]
 	path = Penetration Testing/Tunneling and Exfiltration/meterssh
 	url = https://github.com/trustedsec/meterssh.git
-[submodule "Malware/Honeypot/mailoney"]
-	path = Honeypot/Network Services/mailoney
-	url = https://github.com/awhitehatter/mailoney.git
 [submodule "Malware/Honeypot/hontel"]
 	path = Honeypot/Network Services/hontel
 	url = https://github.com/stamparm/hontel.git
@@ -1744,9 +1525,6 @@
 [submodule "Penetration Testing/Post Exploitation/paragon"]
 	path = Penetration Testing/Command and Control/paragon
 	url = https://github.com/KCarretto/paragon.git
-[submodule "Penetration Testing/Post Exploitation/Apfell"]
-	path = Penetration Testing/Command and Control/Apfell
-	url = https://github.com/its-a-feature/Apfell.git
 [submodule "Penetration Testing/Exploiting/Macrome"]
 	path = Penetration Testing/Payloads/Macrome
 	url = https://github.com/michaelweber/Macrome.git
@@ -1756,9 +1534,6 @@
 [submodule "Malware/Honeypot/Tango"]
 	path = Honeypot/Platforms and Analysis/Tango
 	url = https://github.com/aplura/Tango.git
-[submodule "Malware/Honeypot/OWASP-Honeypot"]
-	path = Honeypot/Platforms and Analysis/OWASP-Honeypot
-	url = https://github.com/zdresearch/OWASP-Honeypot.git
 [submodule "Malware/Honeypot/Honeypot"]
 	path = Honeypot/Network Services/Honeypot
 	url = https://github.com/Shmakov/Honeypot.git
@@ -1849,15 +1624,9 @@
 [submodule "Penetration Testing/Fuzzing/winafl_inmemory"]
 	path = Penetration Testing/Fuzzing/winafl_inmemory
 	url = https://github.com/s0i37/winafl_inmemory.git
-[submodule "Library/Go/garble"]
-	path = Penetration Testing/Evasion/garble
-	url = https://github.com/mvdan/garble.git
 [submodule "Reverse Engineering/DBI"]
 	path = Reverse Engineering/Emulation and Instrumentation/DBI
 	url = https://github.com/s0i37/DBI.git
-[submodule "Forensics/Incident Response/snoopdigg"]
-	path = Forensics/Incident Response/snoopdigg
-	url = https://github.com/botherder/snoopdigg.git
 [submodule "Forensics/Misc/mass_archive"]
 	path = OSINT/mass_archive
 	url = https://github.com/motherboardgithub/mass_archive.git
@@ -1870,9 +1639,6 @@
 [submodule "Penetration Testing/Exploiting/nishang"]
 	path = Penetration Testing/Post Exploitation/nishang
 	url = https://github.com/samratashok/nishang.git
-[submodule "Security/Endpoint Security/ProcMon-for-Linux"]
-	path = Defensive Security/Endpoint Detection/ProcMon-for-Linux
-	url = https://github.com/microsoft/ProcMon-for-Linux.git
 [submodule "Security/Network Security/pi-hole"]
 	path = Defensive Security/Network Defense/pi-hole
 	url = https://github.com/pi-hole/pi-hole.git
@@ -1891,15 +1657,9 @@
 [submodule "Penetration Testing/Exploits/CVE-2020-1301"]
 	path = Penetration Testing/Exploits/CVE-2020-1301
 	url = https://github.com/shubham0d/CVE-2020-1301.git
-[submodule "Penetration Testing/Training/juliart"]
-	path = Training and Labs/Lab Builders/juliart
-	url = https://github.com/iknowjason/juliart.git
 [submodule "Penetration Testing/Training/GRFICS"]
 	path = Training and Labs/Vulnerable Applications/GRFICS
 	url = https://github.com/djformby/GRFICS.git
-[submodule "Penetration Testing/Web/dirble"]
-	path = Penetration Testing/Web/dirble
-	url = https://github.com/nccgroup/dirble.git
 [submodule "Penetration Testing/Web/XSpear"]
 	path = Penetration Testing/Web/XSpear
 	url = https://github.com/hahwul/XSpear.git
@@ -1909,15 +1669,9 @@
 [submodule "Reverse Engineering/APKiD"]
 	path = Reverse Engineering/Bytecode and Mobile/APKiD
 	url = https://github.com/rednaga/APKiD.git
-[submodule "Reverse Engineering/flare-emu"]
-	path = Reverse Engineering/Emulation and Instrumentation/flare-emu
-	url = https://github.com/fireeye/flare-emu.git
 [submodule "Penetration Testing/Exploiting/SharpBlock"]
 	path = Penetration Testing/Evasion/SharpBlock
 	url = https://github.com/CCob/SharpBlock.git
-[submodule "Malware/Static Analysis/quark-engine"]
-	path = Malware Analysis/Static Analysis/quark-engine
-	url = https://github.com/quark-engine/quark-engine.git
 [submodule "Forensics/Mobile/iOSbackup"]
 	path = Forensics/Mobile/iOSbackup
 	url = https://github.com/avibrazil/iOSbackup.git
@@ -1957,9 +1711,6 @@
 [submodule "Penetration Testing/Web/crlfuzz"]
 	path = Penetration Testing/Web/crlfuzz
 	url = https://github.com/dwisiswant0/crlfuzz.git
-[submodule "Reverse Engineering/hvmi"]
-	path = Reverse Engineering/Emulation and Instrumentation/hvmi
-	url = https://github.com/hvmi/hvmi.git
 [submodule "Penetration Testing/Post Exploitation/shad0w"]
 	path = Penetration Testing/Command and Control/shad0w
 	url = https://github.com/bats3c/shad0w.git
@@ -1969,9 +1720,6 @@
 [submodule "Library/Python/python-idb"]
 	path = Reverse Engineering/Binary Analysis/python-idb
 	url = https://github.com/williballenthin/python-idb.git
-[submodule "Malware/Dynamic Analysis/speakeasy"]
-	path = Reverse Engineering/Emulation and Instrumentation/speakeasy
-	url = https://github.com/fireeye/speakeasy.git
 [submodule "Reverse Engineering/vmx_intrinsics"]
 	path = Reverse Engineering/Plugins/vmx_intrinsics
 	url = https://github.com/synacktiv/vmx_intrinsics.git
@@ -2053,9 +1801,6 @@
 [submodule "Security/Endpoint Security/openedr"]
 	path = Defensive Security/Endpoint Detection/openedr
 	url = https://github.com/ComodoSecurity/openedr.git
-[submodule "Forensics/Image Forensics/Depix"]
-	path = Forensics/Disk and File/Depix
-	url = https://github.com/beurtschipper/Depix.git
 [submodule "Penetration Testing/Exploiting/PEzor"]
 	path = Penetration Testing/Evasion/PEzor
 	url = https://github.com/phra/PEzor.git
@@ -2167,9 +1912,6 @@
 [submodule "Penetration Testing/Exploiting/laf"]
 	path = Penetration Testing/Wireless/laf
 	url = https://github.com/IOActive/laf.git
-[submodule "Penetration Testing/Exploiting/caldera"]
-	path = Penetration Testing/Post Exploitation/caldera
-	url = https://github.com/mitre/caldera.git
 [submodule "Security/Phishing/phishdetect"]
 	path = Defensive Security/Phishing Detection/phishdetect
 	url = https://github.com/phishdetect/phishdetect.git
@@ -2179,9 +1921,6 @@
 [submodule "Malware/Static Analysis/Yobi"]
 	path = Malware Analysis/Detection and YARA/Yobi
 	url = https://github.com/imp0rtp3/Yobi.git
-[submodule "Penetration Testing/Exploits/CVE-2021-34473"]
-	path = Penetration Testing/Exploits/CVE-2021-34473
-	url = https://github.com/phamphuqui1998/CVE-2021-34473.git
 [submodule "Penetration Testing/Info Gathering/CloudFail"]
 	path = Penetration Testing/Reconnaissance/CloudFail
 	url = https://github.com/m0rtem/CloudFail.git
@@ -2209,9 +1948,6 @@
 [submodule "Reverse Engineering/rarvmtools"]
 	path = Reverse Engineering/Binary Analysis/rarvmtools
 	url = https://github.com/taviso/rarvmtools.git
-[submodule "Malware/Intelligence/GreedyBear"]
-	path = Honeypot/Platforms and Analysis/GreedyBear
-	url = https://github.com/honeynet/GreedyBear.git
 [submodule "Penetration Testing/Exploits/dirtycow.cr"]
 	path = Penetration Testing/Exploits/dirtycow.cr
 	url = https://github.com/xlucas/dirtycow.cr.git
@@ -2236,9 +1972,6 @@
 [submodule "Penetration Testing/Post Exploitation/GTFONow"]
 	path = Penetration Testing/Privilege Escalation/GTFONow
 	url = https://github.com/Frissi0n/GTFONow.git
-[submodule "Penetration Testing/Post Exploitation/PEASS-ng"]
-	path = Penetration Testing/Privilege Escalation/PEASS-ng
-	url = https://github.com/carlospolop/PEASS-ng.git
 [submodule "Penetration Testing/Exploits/proxyshell-poc"]
 	path = Penetration Testing/Exploits/proxyshell-poc
 	url = https://github.com/dmaasland/proxyshell-poc.git
@@ -2248,15 +1981,9 @@
 [submodule "Penetration Testing/Info Gathering/shhgit"]
 	path = Code Auditing/Secrets/shhgit
 	url = https://github.com/eth0izzle/shhgit.git
-[submodule "Code Auditing/Static Analysis/gitleaks"]
-	path = Code Auditing/Secrets/gitleaks
-	url = https://github.com/zricethezav/gitleaks.git
 [submodule "Security/Cloud Security/PurplePanda"]
 	path = Penetration Testing/Cloud and Containers/PurplePanda
 	url = https://github.com/carlospolop/PurplePanda.git
-[submodule "Penetration Testing/Post Exploitation/boopkit"]
-	path = Penetration Testing/Post Exploitation/boopkit
-	url = https://github.com/kris-nova/boopkit.git
 [submodule "Penetration Testing/Reporting/pwndoc"]
 	path = Penetration Testing/Reporting/pwndoc
 	url = https://github.com/pwndoc/pwndoc.git
@@ -2287,12 +2014,6 @@
 [submodule "Penetration Testing/Exploits/CVE-2022-25636"]
 	path = Penetration Testing/Exploits/CVE-2022-25636
 	url = https://github.com/Bonfee/CVE-2022-25636.git
-[submodule "Penetration Testing/Post Exploitation/lsassy"]
-	path = Penetration Testing/Credential Access/lsassy
-	url = https://github.com/Hackndo/lsassy.git
-[submodule "Penetration Testing/Post Exploitation/sam-the-admin"]
-	path = Penetration Testing/Active Directory/sam-the-admin
-	url = https://github.com/WazeHell/sam-the-admin.git
 [submodule "Security/Identity/ad-password-protection"]
 	path = Defensive Security/Hardening and Auditing/ad-password-protection
 	url = https://github.com/lithnet/ad-password-protection.git
@@ -2320,9 +2041,6 @@
 [submodule "Forensics/Incident Response/event2timeline"]
 	path = Forensics/Logs and Timeline/event2timeline
 	url = https://github.com/certsocietegenerale/event2timeline.git
-[submodule "Penetration Testing/Mobile/apk-mitm"]
-	path = Penetration Testing/Mobile/apk-mitm
-	url = https://github.com/shroudedcode/apk-mitm.git
 [submodule "Penetration Testing/Mobile/Uncertify"]
 	path = Penetration Testing/Mobile/Uncertify
 	url = https://github.com/felHR85/Uncertify.git
@@ -2344,9 +2062,6 @@
 [submodule "Forensics/File Forensics/mac_apt"]
 	path = Forensics/Disk and File/mac_apt
 	url = https://github.com/ydkhatri/mac_apt.git
-[submodule "Forensics/Incident Response/chainsaw"]
-	path = Forensics/Logs and Timeline/chainsaw
-	url = https://github.com/WithSecureLabs/chainsaw.git
 [submodule "Cryptography/stego-toolkit"]
 	path = Cryptography/stego-toolkit
 	url = https://github.com/DominicBreuker/stego-toolkit.git
@@ -2359,18 +2074,9 @@
 [submodule "Malware/Source Code/SubSeven"]
 	path = Malware Analysis/Samples and Source Code/SubSeven
 	url = https://github.com/DarkCoderSc/SubSeven.git
-[submodule "Penetration Testing/Info Gathering/Amass"]
-	path = Penetration Testing/Reconnaissance/Amass
-	url = https://github.com/OWASP/Amass.git
-[submodule "Penetration Testing/Reporting/APTRS"]
-	path = Penetration Testing/Reporting/APTRS
-	url = https://github.com/Anof-cyber/APTRS.git
 [submodule "Penetration Testing/Info Gathering/checksec.rs"]
 	path = Reverse Engineering/Binary Analysis/checksec.rs
 	url = https://github.com/etke/checksec.rs.git
-[submodule "Penetration Testing/Port Scanning/RustScan"]
-	path = Penetration Testing/Reconnaissance/RustScan
-	url = https://github.com/RustScan/RustScan.git
 [submodule "Reverse Engineering/synchrony"]
 	path = Reverse Engineering/Deobfuscation/synchrony
 	url = https://github.com/relative/synchrony.git
@@ -2413,9 +2119,6 @@
 [submodule "Malware/Source Code/RDP_Backdoor"]
 	path = Malware Analysis/Samples and Source Code/RDP_Backdoor
 	url = https://github.com/mr-r3b00t/RDP_Backdoor.git
-[submodule "Code Auditing/Static Analysis/mariana-trench"]
-	path = Code Auditing/Static Analysis/mariana-trench
-	url = https://github.com/facebook/mariana-trench.git
 [submodule "Penetration Testing/Exploits/CVE-2022-21894"]
 	path = Penetration Testing/Exploits/CVE-2022-21894
 	url = https://github.com/Wack0/CVE-2022-21894.git
@@ -2566,9 +2269,6 @@
 [submodule "Penetration Testing/Exploiting/gcpwn"]
 	path = Penetration Testing/Cloud and Containers/gcpwn
 	url = https://github.com/NetSPI/gcpwn.git
-[submodule "Malware/Honeypot/DECEIVE"]
-	path = Honeypot/Network Services/DECEIVE
-	url = https://github.com/splunk/DECEIVE.git
 [submodule "Malware/Honeypot/koney"]
 	path = Honeypot/Platforms and Analysis/koney
 	url = https://github.com/dynatrace-oss/koney.git
@@ -2683,9 +2383,6 @@
 [submodule "Penetration Testing/Mobile/root_avd"]
 	path = Penetration Testing/Mobile/root_avd
 	url = https://github.com/0xFireball/root_avd.git
-[submodule "Penetration Testing/Post Exploitation/CredCrack"]
-	path = Penetration Testing/Credential Access/CredCrack
-	url = https://github.com/gojhonny/CredCrack.git
 [submodule "Penetration Testing/Post Exploitation/creddump"]
 	path = Penetration Testing/Credential Access/creddump
 	url = https://github.com/moyix/creddump.git
@@ -2704,3 +2401,306 @@
 [submodule "Penetration Testing/Info Gathering/testssl.sh"]
 	path = Penetration Testing/TLS/testssl.sh
 	url = https://github.com/testssl/testssl.sh.git
+[submodule "Network/Capture/arkime"]
+	path = Network/Capture/arkime
+	url = https://github.com/arkime/arkime.git
+[submodule "Network/IDS and Monitoring/zeek"]
+	path = Network/IDS and Monitoring/zeek
+	url = https://github.com/zeek/zeek.git
+[submodule "Penetration Testing/Cloud and Containers/ScoutSuite"]
+	path = Penetration Testing/Cloud and Containers/ScoutSuite
+	url = https://github.com/nccgroup/ScoutSuite.git
+[submodule "Code Auditing/Secrets/gitleaks"]
+	path = Code Auditing/Secrets/gitleaks
+	url = https://github.com/gitleaks/gitleaks.git
+[submodule "Code Auditing/Secrets/trufflehog"]
+	path = Code Auditing/Secrets/trufflehog
+	url = https://github.com/trufflesecurity/trufflehog.git
+[submodule "Code Auditing/Static Analysis/mariana-trench"]
+	path = Code Auditing/Static Analysis/mariana-trench
+	url = https://github.com/meta/mariana-trench.git
+[submodule "Defensive Security/Cloud Security/cartography"]
+	path = Defensive Security/Cloud Security/cartography
+	url = https://github.com/cartography-cncf/cartography.git
+[submodule "Defensive Security/Endpoint Detection/ProcMon-Linux"]
+	path = Defensive Security/Endpoint Detection/ProcMon-Linux
+	url = https://github.com/microsoft/ProcMon-Linux.git
+[submodule "Defensive Security/Hardening and Auditing/hardentools"]
+	path = Defensive Security/Hardening and Auditing/hardentools
+	url = https://github.com/hardentools/hardentools.git
+[submodule "Defensive Security/Hardening and Auditing/secure_headers"]
+	path = Defensive Security/Hardening and Auditing/secure_headers
+	url = https://github.com/github/secure_headers.git
+[submodule "Distributions/commando-vm"]
+	path = Distributions/commando-vm
+	url = https://github.com/mandiant/commando-vm.git
+[submodule "Distributions/flare-vm"]
+	path = Distributions/flare-vm
+	url = https://github.com/mandiant/flare-vm.git
+[submodule "Forensics/Disk and File/Depixelization_poc"]
+	path = Forensics/Disk and File/Depixelization_poc
+	url = https://github.com/spipm/Depixelization_poc.git
+[submodule "Forensics/Disk and File/osxcollector"]
+	path = Forensics/Disk and File/osxcollector
+	url = https://github.com/YelpArchive/osxcollector.git
+[submodule "Forensics/Incident Response/pcqf"]
+	path = Forensics/Incident Response/pcqf
+	url = https://github.com/botherder/pcqf.git
+[submodule "Forensics/Logs and Timeline/chainsaw"]
+	path = Forensics/Logs and Timeline/chainsaw
+	url = https://github.com/WithSecureOpenSource/chainsaw.git
+[submodule "Honeypot/Network Services/DECEIVE"]
+	path = Honeypot/Network Services/DECEIVE
+	url = https://github.com/Cisco-Talos/DECEIVE.git
+[submodule "Honeypot/Network Services/mailoney"]
+	path = Honeypot/Network Services/mailoney
+	url = https://github.com/phin3has/mailoney.git
+[submodule "Honeypot/Platforms and Analysis/GreedyBear"]
+	path = Honeypot/Platforms and Analysis/GreedyBear
+	url = https://github.com/GreedyBear-Project/GreedyBear.git
+[submodule "Honeypot/Platforms and Analysis/Python-Honeypot"]
+	path = Honeypot/Platforms and Analysis/Python-Honeypot
+	url = https://github.com/OWASP/Python-Honeypot.git
+[submodule "Honeypot/Platforms and Analysis/tpotce"]
+	path = Honeypot/Platforms and Analysis/tpotce
+	url = https://github.com/telekom-security/tpotce.git
+[submodule "Malware Analysis/Dynamic Analysis/lisa"]
+	path = Malware Analysis/Dynamic Analysis/lisa
+	url = https://github.com/danielpoliakov/lisa.git
+[submodule "Malware Analysis/Lab/al-khaser"]
+	path = Malware Analysis/Lab/al-khaser
+	url = https://github.com/ayoubfaouzi/al-khaser.git
+[submodule "Malware Analysis/Lab/flare-fakenet-ng"]
+	path = Malware Analysis/Lab/flare-fakenet-ng
+	url = https://github.com/mandiant/flare-fakenet-ng.git
+[submodule "Malware Analysis/Samples and Source Code/Carberp"]
+	path = Malware Analysis/Samples and Source Code/Carberp
+	url = https://github.com/hryuk/Carberp.git
+[submodule "Malware Analysis/Samples and Source Code/Zeus"]
+	path = Malware Analysis/Samples and Source Code/Zeus
+	url = https://github.com/zeustrojancode/Zeus.git
+[submodule "Malware Analysis/Static Analysis/CFGScanDroid"]
+	path = Malware Analysis/Static Analysis/CFGScanDroid
+	url = https://github.com/TACIXAT/CFGScanDroid.git
+[submodule "Malware Analysis/Static Analysis/pypdf"]
+	path = Malware Analysis/Static Analysis/pypdf
+	url = https://github.com/py-pdf/pypdf.git
+[submodule "Malware Analysis/Static Analysis/quark-engine"]
+	path = Malware Analysis/Static Analysis/quark-engine
+	url = https://github.com/ev-flow/quark-engine.git
+[submodule "Network/Capture/openli"]
+	path = Network/Capture/openli
+	url = https://github.com/OpenLI-NZ/openli.git
+[submodule "Network/Capture/pcapy"]
+	path = Network/Capture/pcapy
+	url = https://github.com/helpsystems/pcapy.git
+[submodule "Network/Capture/WebPcap"]
+	path = Network/Capture/WebPcap
+	url = https://github.com/tobi-laa/WebPcap.git
+[submodule "Network/Packet Crafting/libdnet"]
+	path = Network/Packet Crafting/libdnet
+	url = https://github.com/ofalk/libdnet.git
+[submodule "Penetration Testing/Active Directory/sam-the-admin"]
+	path = Penetration Testing/Active Directory/sam-the-admin
+	url = https://github.com/safebuffer/sam-the-admin.git
+[submodule "Penetration Testing/Command and Control/Empire"]
+	path = Penetration Testing/Command and Control/Empire
+	url = https://github.com/EmpireProject/Empire.git
+[submodule "Penetration Testing/Command and Control/Mythic"]
+	path = Penetration Testing/Command and Control/Mythic
+	url = https://github.com/its-a-feature/Mythic.git
+[submodule "Penetration Testing/Command and Control/poet"]
+	path = Penetration Testing/Command and Control/poet
+	url = https://github.com/offlinemark/poet.git
+[submodule "Penetration Testing/Command and Control/WEASEL"]
+	path = Penetration Testing/Command and Control/WEASEL
+	url = https://github.com/facebookarchive/WEASEL.git
+[submodule "Penetration Testing/Credential Access/CredCrack"]
+	path = Penetration Testing/Credential Access/CredCrack
+	url = https://github.com/jobroche/CredCrack.git
+[submodule "Penetration Testing/Credential Access/lsassy"]
+	path = Penetration Testing/Credential Access/lsassy
+	url = https://github.com/login-securite/lsassy.git
+[submodule "Penetration Testing/Credential Access/mimikittenz"]
+	path = Penetration Testing/Credential Access/mimikittenz
+	url = https://github.com/orlyjamie/mimikittenz.git
+[submodule "Penetration Testing/Evasion/garble"]
+	path = Penetration Testing/Evasion/garble
+	url = https://github.com/burrowers/garble.git
+[submodule "Penetration Testing/Exploit Development/routersploit"]
+	path = Penetration Testing/Exploit Development/routersploit
+	url = https://github.com/threat9/routersploit.git
+[submodule "Penetration Testing/Exploit Development/shellen"]
+	path = Penetration Testing/Exploit Development/shellen
+	url = https://github.com/konatabrk/shellen.git
+[submodule "Penetration Testing/Exploits/BlueGate"]
+	path = Penetration Testing/Exploits/BlueGate
+	url = https://github.com/ly4k/BlueGate.git
+[submodule "Penetration Testing/Exploits/CVE-2021-34473"]
+	path = Penetration Testing/Exploits/CVE-2021-34473
+	url = https://github.com/p2-98/CVE-2021-34473.git
+[submodule "Penetration Testing/Exploits/exploitdb"]
+	path = Penetration Testing/Exploits/exploitdb
+	url = https://github.com/offensive-security/exploitdb.git
+[submodule "Penetration Testing/Exploits/qemu-vm-escape"]
+	path = Penetration Testing/Exploits/qemu-vm-escape
+	url = https://github.com/0xKira/qemu-vm-escape.git
+[submodule "Penetration Testing/Fuzzing/AFLplusplus"]
+	path = Penetration Testing/Fuzzing/AFLplusplus
+	url = https://github.com/AFLplusplus/AFLplusplus.git
+[submodule "Penetration Testing/Mobile/apk-mitm"]
+	path = Penetration Testing/Mobile/apk-mitm
+	url = https://github.com/niklashigi/apk-mitm.git
+[submodule "Penetration Testing/Mobile/drozer"]
+	path = Penetration Testing/Mobile/drozer
+	url = https://github.com/ReversecLabs/drozer.git
+[submodule "Penetration Testing/Password Cracking/john"]
+	path = Penetration Testing/Password Cracking/john
+	url = https://github.com/openwall/john.git
+[submodule "Penetration Testing/Post Exploitation/boopkit"]
+	path = Penetration Testing/Post Exploitation/boopkit
+	url = https://github.com/krisnova/boopkit.git
+[submodule "Penetration Testing/Post Exploitation/caldera"]
+	path = Penetration Testing/Post Exploitation/caldera
+	url = https://github.com/apache/caldera.git
+[submodule "Penetration Testing/Post Exploitation/enumdb"]
+	path = Penetration Testing/Post Exploitation/enumdb
+	url = https://github.com/m8sec/enumdb.git
+[submodule "Penetration Testing/Privilege Escalation/linux-exploit-suggester"]
+	path = Penetration Testing/Privilege Escalation/linux-exploit-suggester
+	url = https://github.com/The-Z-Labs/linux-exploit-suggester.git
+[submodule "Penetration Testing/Privilege Escalation/Linux_Exploit_Suggester"]
+	path = Penetration Testing/Privilege Escalation/Linux_Exploit_Suggester
+	url = https://github.com/InteliSecureLabs/Linux_Exploit_Suggester.git
+[submodule "Penetration Testing/Privilege Escalation/PEASS-ng"]
+	path = Penetration Testing/Privilege Escalation/PEASS-ng
+	url = https://github.com/peass-ng/PEASS-ng.git
+[submodule "Penetration Testing/Privilege Escalation/Windows-Exploit-Suggester"]
+	path = Penetration Testing/Privilege Escalation/Windows-Exploit-Suggester
+	url = https://github.com/strozfriedberg/Windows-Exploit-Suggester.git
+[submodule "Penetration Testing/Reconnaissance/amass"]
+	path = Penetration Testing/Reconnaissance/amass
+	url = https://github.com/owasp-amass/amass.git
+[submodule "Penetration Testing/Reconnaissance/EyeWitness"]
+	path = Penetration Testing/Reconnaissance/EyeWitness
+	url = https://github.com/RedSiege/EyeWitness.git
+[submodule "Penetration Testing/Reconnaissance/ipscan"]
+	path = Penetration Testing/Reconnaissance/ipscan
+	url = https://github.com/angryip/ipscan.git
+[submodule "Penetration Testing/Reconnaissance/ivre"]
+	path = Penetration Testing/Reconnaissance/ivre
+	url = https://github.com/ivre/ivre.git
+[submodule "Penetration Testing/Reconnaissance/knockpy"]
+	path = Penetration Testing/Reconnaissance/knockpy
+	url = https://github.com/guelfoweb/knockpy.git
+[submodule "Penetration Testing/Reconnaissance/RustScan"]
+	path = Penetration Testing/Reconnaissance/RustScan
+	url = https://github.com/bee-san/RustScan.git
+[submodule "Penetration Testing/Reconnaissance/subfinder"]
+	path = Penetration Testing/Reconnaissance/subfinder
+	url = https://github.com/projectdiscovery/subfinder.git
+[submodule "Penetration Testing/Reporting/APTRS"]
+	path = Penetration Testing/Reporting/APTRS
+	url = https://github.com/APTRS/APTRS.git
+[submodule "Penetration Testing/Tunneling and Exfiltration/DNSlivery"]
+	path = Penetration Testing/Tunneling and Exfiltration/DNSlivery
+	url = https://github.com/samybaiwir/DNSlivery.git
+[submodule "Penetration Testing/Vulnerability Scanning/spoodle"]
+	path = Penetration Testing/Vulnerability Scanning/spoodle
+	url = https://github.com/avicoder/spoodle.git
+[submodule "Penetration Testing/Web/dirble"]
+	path = Penetration Testing/Web/dirble
+	url = https://github.com/Isona/dirble.git
+[submodule "Penetration Testing/Web/joomscan"]
+	path = Penetration Testing/Web/joomscan
+	url = https://github.com/OWASP/joomscan.git
+[submodule "Penetration Testing/Web/NoSQLMap"]
+	path = Penetration Testing/Web/NoSQLMap
+	url = https://github.com/codingo/NoSQLMap.git
+[submodule "Penetration Testing/Wireless/WiFiDuck"]
+	path = Penetration Testing/Wireless/WiFiDuck
+	url = https://github.com/SpacehuhnTech/WiFiDuck.git
+[submodule "Privacy and Anonymity/goSecure"]
+	path = Privacy and Anonymity/goSecure
+	url = https://github.com/nsacyber/goSecure.git
+[submodule "Privacy and Anonymity/libsignal-service-java"]
+	path = Privacy and Anonymity/libsignal-service-java
+	url = https://github.com/signalapp/libsignal-service-java.git
+[submodule "Privacy and Anonymity/nipe"]
+	path = Privacy and Anonymity/nipe
+	url = https://github.com/htrgouvea/nipe.git
+[submodule "Reverse Engineering/Binary Analysis/ctf_import"]
+	path = Reverse Engineering/Binary Analysis/ctf_import
+	url = https://github.com/sciencemanx/ctf_import.git
+[submodule "Reverse Engineering/Binary Analysis/protobuf-inspector"]
+	path = Reverse Engineering/Binary Analysis/protobuf-inspector
+	url = https://github.com/mildsunrise/protobuf-inspector.git
+[submodule "Reverse Engineering/Bytecode and Mobile/flare-bytecode_graph"]
+	path = Reverse Engineering/Bytecode and Mobile/flare-bytecode_graph
+	url = https://github.com/mandiant/flare-bytecode_graph.git
+[submodule "Reverse Engineering/Debuggers/python-ptrace"]
+	path = Reverse Engineering/Debuggers/python-ptrace
+	url = https://github.com/vstinner/python-ptrace.git
+[submodule "Reverse Engineering/Disassemblers and Decompilers/capstone"]
+	path = Reverse Engineering/Disassemblers and Decompilers/capstone
+	url = https://github.com/capstone-engine/capstone.git
+[submodule "Reverse Engineering/Disassemblers and Decompilers/plasma"]
+	path = Reverse Engineering/Disassemblers and Decompilers/plasma
+	url = https://github.com/plasma-disassembler/plasma.git
+[submodule "Reverse Engineering/Disassemblers and Decompilers/radare2-bindings"]
+	path = Reverse Engineering/Disassemblers and Decompilers/radare2-bindings
+	url = https://github.com/radareorg/radare2-bindings.git
+[submodule "Reverse Engineering/Emulation and Instrumentation/DECAF"]
+	path = Reverse Engineering/Emulation and Instrumentation/DECAF
+	url = https://github.com/decaf-project/DECAF.git
+[submodule "Reverse Engineering/Emulation and Instrumentation/flare-emu"]
+	path = Reverse Engineering/Emulation and Instrumentation/flare-emu
+	url = https://github.com/mandiant/flare-emu.git
+[submodule "Reverse Engineering/Emulation and Instrumentation/hvmi"]
+	path = Reverse Engineering/Emulation and Instrumentation/hvmi
+	url = https://github.com/bitdefender/hvmi.git
+[submodule "Reverse Engineering/Emulation and Instrumentation/qira"]
+	path = Reverse Engineering/Emulation and Instrumentation/qira
+	url = https://github.com/geohot/qira.git
+[submodule "Reverse Engineering/Emulation and Instrumentation/speakeasy"]
+	path = Reverse Engineering/Emulation and Instrumentation/speakeasy
+	url = https://github.com/mandiant/speakeasy.git
+[submodule "Reverse Engineering/Firmware/binwalk"]
+	path = Reverse Engineering/Firmware/binwalk
+	url = https://github.com/ReFirmLabs/binwalk.git
+[submodule "Reverse Engineering/Plugins/flare-ida"]
+	path = Reverse Engineering/Plugins/flare-ida
+	url = https://github.com/mandiant/flare-ida.git
+[submodule "Reverse Engineering/Plugins/idawasm"]
+	path = Reverse Engineering/Plugins/idawasm
+	url = https://github.com/mandiant/idawasm.git
+[submodule "Reverse Engineering/Plugins/SimplifyGraph"]
+	path = Reverse Engineering/Plugins/SimplifyGraph
+	url = https://github.com/mandiant/SimplifyGraph.git
+[submodule "Social Engineering/BlackPhish"]
+	path = Social Engineering/BlackPhish
+	url = https://github.com/yangr0/BlackPhish.git
+[submodule "Threat Intelligence/IntelOwl"]
+	path = Threat Intelligence/IntelOwl
+	url = https://github.com/intelowlproject/IntelOwl.git
+[submodule "Training and Labs/CTF Platforms/CTFd"]
+	path = Training and Labs/CTF Platforms/CTFd
+	url = https://github.com/CTFd/CTFd.git
+[submodule "Training and Labs/CTF Platforms/fbctf"]
+	path = Training and Labs/CTF Platforms/fbctf
+	url = https://github.com/facebookarchive/fbctf.git
+[submodule "Training and Labs/CTF Platforms/NightShade"]
+	path = Training and Labs/CTF Platforms/NightShade
+	url = https://github.com/akama/NightShade.git
+[submodule "Training and Labs/Vulnerable Applications/DVWA"]
+	path = Training and Labs/Vulnerable Applications/DVWA
+	url = https://github.com/digininja/DVWA.git
+[submodule "Training and Labs/Vulnerable Applications/RopeyTasks"]
+	path = Training and Labs/Vulnerable Applications/RopeyTasks
+	url = https://github.com/iriusrisk/RopeyTasks.git
+[submodule "Malware Analysis/Static Analysis/flare-floss"]
+	path = Malware Analysis/Static Analysis/flare-floss
+	url = https://github.com/mandiant/flare-floss.git
+[submodule "Training and Labs/Lab Builders/PurpleCloud"]
+	path = Training and Labs/Lab Builders/PurpleCloud
+	url = https://github.com/iknowjason/PurpleCloud.git
