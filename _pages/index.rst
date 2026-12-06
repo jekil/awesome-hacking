@@ -249,7 +249,6 @@ Memory Forensics
 - `LiME <https://github.com/jtsylve/LiME>`_ - Linux Memory Extractor: loadable kernel module to acquire volatile memory.
 - `MemProcFS <https://github.com/ufrisk/MemProcFS>`_ - An easy and convenient way of viewing physical memory as files in a virtual file system.
 - `Mquire <https://github.com/trailofbits/mquire>`_ - Zero-dependency Linux memory forensics PoC — leverages kernel-embedded BTF and kallsyms for type-aware memory analysis without external debug info.
-- `Rekall <http://www.rekall-forensic.com>`_ - Memory analysis framework developed by Google.
 - `Volatility <https://github.com/volatilityfoundation/volatility3>`_ - Volatility is the world's most widely used framework for extracting digital artifacts from volatile memory (RAM) samples. The extraction techniques are performed completely independent of the system being investigated but offer visibility into the runtime state of the system. The framework is intended to introduce people to the techniques and complexities associated with extracting digital artifacts from volatile memory samples and provide a platform for further work into this exciting area of research.
 
 Mobile
@@ -562,7 +561,6 @@ Active Directory
 - `Certify <https://github.com/GhostPack/Certify>`_ - C# tool to enumerate and abuse misconfigurations in Active Directory Certificate Services.
 - `Certipy <https://github.com/ly4k/Certipy>`_ - Tool to enumerate and abuse Active Directory Certificate Services.
 - `Coercer <https://github.com/p0dalirius/Coercer>`_ - Coerces a Windows server to authenticate to an arbitrary machine through many RPC methods.
-- `CrackMapExec <https://github.com/byt3bl33d3r/CrackMapExec>`_ - A post-exploitation tool that helps automate assessing the security of large Active Directory networks.
 - `Enum4linux-ng <https://github.com/cddmp/enum4linux-ng>`_ - Next-generation enumeration of information from Windows and Samba systems.
 - `GetVulnerableGPO <https://github.com/gpoguy/GetVulnerableGPO.git>`_ - PowerShell script to find 'vulnerable' security-related GPOs that should be hardended.
 - `Impacket <https://github.com/fortra/impacket>`_ - Python classes and example tools for working with network protocols such as SMB, MSRPC, Kerberos and LDAP.
@@ -606,7 +604,6 @@ Command and Control
 -------------------
 
 - `AdaptixC2 <https://github.com/Adaptix-Framework/AdaptixC2>`_ - Extensible post-exploitation and adversarial emulation framework for penetration testers.
-- `Apfell <https://github.com/its-a-feature/Apfell>`_ - A collaborative, multi-platform, red teaming framework.
 - `Covenant <https://github.com/cobbr/Covenant>`_ - Covenant is a .NET command and control framework that aims to highlight the attack surface of .NET, make the use of offensive .NET tradecraft easier, and serve as a collaborative command and control platform for red teamers.
 - `DBC2 <https://github.com/Arno0x/DBC2>`_ - DropboxC2 is a modular post-exploitation tool, composed of an agent running on the victim's machine, a controler, running on any machine, powershell modules, and Dropbox servers as a means of communication.
 - `Empire <http://www.powershellempire.com>`_ - Empire is a pure PowerShell post-exploitation agent.
@@ -615,6 +612,7 @@ Command and Control
 - `Havoc Framework <https://github.com/HavocFramework/Havoc>`_ - A modern and malleable post-exploitation command and control framework.
 - `Merlin <https://github.com/Ne0nd0g/merlin>`_ - Cross-platform post-exploitation HTTP/2 command and control server and agent written in Go.
 - `MicroBackdoor <https://github.com/Cr4sh/MicroBackdoor>`_ - C2 tool for Windows targets with easy customizable code base and small footprint. Micro Backdoor consists from server, client and dropper. It wasn't designed as replacement for your favorite post-exploitation tools but rather as really minimalistic thing with all of the basic features in less than 5000 lines of code.
+- `Mythic <https://github.com/its-a-feature/Mythic>`_ - A collaborative, multi-platform, red teaming framework.
 - `Paragon <https://github.com/KCarretto/paragon>`_ - Red Team engagement platform with the goal of unifying offensive tools behind a simple UI.
 - `Poet <https://github.com/mossberg/poet>`_ - Post-exploitation tool.
 - `PoshC2 <https://github.com/nettitude/PoshC2>`_ - A proxy aware C2 framework used to aid red teamers with post-exploitation and lateral movement.
@@ -971,7 +969,6 @@ Reconnaissance
 - `SMBMap <https://github.com/ShawnDEvans/smbmap>`_ - A handy SMB enumeration tool.
 - `SPARTA <https://github.com/SECFORCE/sparta>`_ - Network Infrastructure Penetration Testing Tool.
 - `SQLRecon <https://github.com/skahwah/SQLRecon>`_ - A C# MS SQL toolkit designed for offensive reconnaissance and post-exploitation.
-- `Spyse.py <https://github.com/zeropwn/spyse.py>`_ - Python API wrapper and command-line client for the tools hosted on spyse.com.
 - `SubFinder <https://github.com/subfinder/subfinder>`_ - A subdomain discovery tool that discovers valid subdomains for websites. Designed as a passive framework to be useful for bug bounties and safe for penetration testing.
 - `SubQuest <https://github.com/skepticfx/subquest>`_ - Fast, Elegant subdomain scanner using nodejs.
 - `Subbrute <https://github.com/TheRook/subbrute>`_ - A DNS meta-query spider that enumerates DNS records, and subdomains.
@@ -1092,9 +1089,6 @@ Web
 - `Netsparker <https://www.invicti.com/>`_ - Web Application Security Scanner.
 - `Nikto2 <https://github.com/sullo/nikto>`_ - Web application vulnerability scanner.
 - `NoSQLMap <http://www.nosqlmap.net>`_ - Automated Mongo database and NoSQL web application exploitation tool.
-- `OWASP Xenotix <https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework>`_ - XSS Exploit Framework is an advanced Cross Site Scripting (XSS) vulnerability detection and exploitation framework.
-- `OWASP ZAP <https://hub.docker.com/r/zaproxy/zap-stable>`_ - Current stable owasp zed attack proxy release in embedded docker container.
-- `Paros <https://sourceforge.net/projects/paros/>`_ - A Java based HTTP/HTTPS proxy for assessing web application vulnerability.
 - `PayloadsAllTheThings <https://github.com/swisskyrepo/PayloadsAllTheThings>`_ - A list of useful payloads and bypass for Web Application Security and Pentest/CTF.
 - `Php-jpeg-injector <https://github.com/dlegs/php-jpeg-injector>`_ - Injects php payloads into jpeg images.
 - `Proxyman <https://github.com/ProxymanApp/Proxyman>`_ - Modern. Native. Delightful Web Debugging Proxy for macOS, iOS, and Android.

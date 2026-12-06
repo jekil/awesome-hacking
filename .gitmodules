@@ -400,9 +400,6 @@
 [submodule "Pentration Testing/Fuzzing/construct"]
 	path = Network/Packet Crafting/construct
 	url = https://github.com/construct/construct.git
-[submodule "Forensics/Memory Forensics/rekall"]
-	path = Forensics/Memory Forensics/rekall
-	url = https://github.com/google/rekall.git
 [submodule "Malware/Static Analysis/pdfminer"]
 	path = Malware Analysis/Static Analysis/pdfminer
 	url = https://github.com/euske/pdfminer.git
@@ -463,9 +460,6 @@
 [submodule "Pentration Testing/Web/WS-Attacker"]
 	path = Penetration Testing/Web/WS-Attacker
 	url = https://github.com/RUB-NDS/WS-Attacker.git
-[submodule "Pentration Testing/Web/OWASP-Xenotix-XSS-Exploit-Framework"]
-	path = Penetration Testing/Web/OWASP-Xenotix-XSS-Exploit-Framework
-	url = https://github.com/ajinabraham/OWASP-Xenotix-XSS-Exploit-Framework.git
 [submodule "Pentration Testing/Info Gathering/bundler-audit"]
 	path = Code Auditing/Supply Chain/bundler-audit
 	url = https://github.com/rubysec/bundler-audit.git
@@ -874,9 +868,6 @@
 [submodule "Pentration Testing/Post Exploitation/TheFatRat"]
 	path = Penetration Testing/Payloads/TheFatRat
 	url = https://github.com/Exploit-install/TheFatRat.git
-[submodule "Pentration Testing/Post Exploitation/CrackMapExec"]
-	path = Penetration Testing/Active Directory/CrackMapExec
-	url = https://github.com/byt3bl33d3r/CrackMapExec.git
 [submodule "Pentration Testing/Post Exploitation/RemoteRecon"]
 	path = Penetration Testing/Post Exploitation/RemoteRecon
 	url = https://github.com/xorrior/RemoteRecon.git
@@ -1417,9 +1408,6 @@
 [submodule "Penetration Testing/Port Scanning/zgrab2"]
 	path = Penetration Testing/Reconnaissance/zgrab2
 	url = https://github.com/zmap/zgrab2.git
-[submodule "Penetration Testing/Info Gathering/spyse.py"]
-	path = Penetration Testing/Reconnaissance/spyse.py
-	url = https://github.com/zeropwn/spyse.py.git
 [submodule "Malware/Dynamic Analysis/drakvuf-sandbox"]
 	path = Malware Analysis/Dynamic Analysis/drakvuf-sandbox
 	url = https://github.com/CERT-Polska/drakvuf-sandbox.git
