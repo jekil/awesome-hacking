@@ -5113,3 +5113,165 @@
 [submodule "Training and Labs/Vulnerable Applications/wrongsecrets"]
 	path = Training and Labs/Vulnerable Applications/wrongsecrets
 	url = https://github.com/OWASP/wrongsecrets.git
+[submodule "Code Auditing/Static Analysis/flawfinder"]
+	path = Code Auditing/Static Analysis/flawfinder
+	url = https://github.com/david-a-wheeler/flawfinder.git
+[submodule "Code Auditing/Static Analysis/sonarqube"]
+	path = Code Auditing/Static Analysis/sonarqube
+	url = https://github.com/SonarSource/sonarqube.git
+[submodule "Cryptography/age"]
+	path = Cryptography/age
+	url = https://github.com/FiloSottile/age.git
+[submodule "Defensive Security/graylog2-server"]
+	path = Defensive Security/graylog2-server
+	url = https://github.com/Graylog2/graylog2-server.git
+[submodule "Defensive Security/Hardening and Auditing/openscap"]
+	path = Defensive Security/Hardening and Auditing/openscap
+	url = https://github.com/OpenSCAP/openscap.git
+[submodule "Defensive Security/llm-guard"]
+	path = Defensive Security/llm-guard
+	url = https://github.com/protectai/llm-guard.git
+[submodule "Forensics/Disk and File/exiftool"]
+	path = Forensics/Disk and File/exiftool
+	url = https://github.com/exiftool/exiftool.git
+[submodule "Forensics/Disk and File/testdisk"]
+	path = Forensics/Disk and File/testdisk
+	url = https://github.com/cgsecurity/testdisk.git
+[submodule "Forensics/Incident Response/TheHive"]
+	path = Forensics/Incident Response/TheHive
+	url = https://github.com/TheHive-Project/TheHive.git
+[submodule "Forensics/Memory Forensics/WinPmem"]
+	path = Forensics/Memory Forensics/WinPmem
+	url = https://github.com/Velocidex/WinPmem.git
+[submodule "Forensics/Mobile/andriller"]
+	path = Forensics/Mobile/andriller
+	url = https://github.com/den4uk/andriller.git
+[submodule "Hardware Hacking/BusPirate5-firmware"]
+	path = Hardware Hacking/BusPirate5-firmware
+	url = https://github.com/DangerousPrototypes/BusPirate5-firmware.git
+[submodule "Hardware Hacking/gnuradio"]
+	path = Hardware Hacking/gnuradio
+	url = https://github.com/gnuradio/gnuradio.git
+[submodule "Hardware Hacking/hackrf"]
+	path = Hardware Hacking/hackrf
+	url = https://github.com/greatscottgadgets/hackrf.git
+[submodule "Hardware Hacking/jtagulator"]
+	path = Hardware Hacking/jtagulator
+	url = https://github.com/grandideastudio/jtagulator.git
+[submodule "Hardware Hacking/openocd"]
+	path = Hardware Hacking/openocd
+	url = https://github.com/openocd-org/openocd.git
+[submodule "Hardware Hacking/rtl-sdr"]
+	path = Hardware Hacking/rtl-sdr
+	url = https://github.com/osmocom/rtl-sdr.git
+[submodule "Hardware Hacking/urh"]
+	path = Hardware Hacking/urh
+	url = https://github.com/jopohl/urh.git
+[submodule "Malware Analysis/Dynamic Analysis/systeminformer"]
+	path = Malware Analysis/Dynamic Analysis/systeminformer
+	url = https://github.com/winsiderss/systeminformer.git
+[submodule "OSINT/FOCA"]
+	path = OSINT/FOCA
+	url = https://github.com/ElevenPaths/FOCA.git
+[submodule "OSINT/h8mail"]
+	path = OSINT/h8mail
+	url = https://github.com/khast3x/h8mail.git
+[submodule "OSINT/shodan-python"]
+	path = OSINT/shodan-python
+	url = https://github.com/achillean/shodan-python.git
+[submodule "OSINT/twint"]
+	path = OSINT/twint
+	url = https://github.com/twintproject/twint.git
+[submodule "OSINT/WhatsMyName"]
+	path = OSINT/WhatsMyName
+	url = https://github.com/WebBreacher/WhatsMyName.git
+[submodule "Penetration Testing/Active Directory/pre2k"]
+	path = Penetration Testing/Active Directory/pre2k
+	url = https://github.com/garrettfoster13/pre2k.git
+[submodule "Penetration Testing/Cloud and Containers/MicroBurst"]
+	path = Penetration Testing/Cloud and Containers/MicroBurst
+	url = https://github.com/NetSPI/MicroBurst.git
+[submodule "Penetration Testing/Evasion/Freeze"]
+	path = Penetration Testing/Evasion/Freeze
+	url = https://github.com/optiv/Freeze.git
+[submodule "Penetration Testing/Evasion/ScareCrow"]
+	path = Penetration Testing/Evasion/ScareCrow
+	url = https://github.com/optiv/ScareCrow.git
+[submodule "Penetration Testing/Fuzzing/cargo-fuzz"]
+	path = Penetration Testing/Fuzzing/cargo-fuzz
+	url = https://github.com/rust-fuzz/cargo-fuzz.git
+[submodule "Penetration Testing/Fuzzing/radamsa"]
+	path = Penetration Testing/Fuzzing/radamsa
+	url = https://gitlab.com/akihe/radamsa.git
+[submodule "Penetration Testing/Mobile/medusa"]
+	path = Penetration Testing/Mobile/medusa
+	url = https://github.com/Ch0pin/medusa.git
+[submodule "Penetration Testing/Password Cracking/hashcat-utils"]
+	path = Penetration Testing/Password Cracking/hashcat-utils
+	url = https://github.com/hashcat/hashcat-utils.git
+[submodule "Penetration Testing/Password Cracking/hashID"]
+	path = Penetration Testing/Password Cracking/hashID
+	url = https://github.com/psypanda/hashID.git
+[submodule "Penetration Testing/Password Cracking/Name-That-Hash"]
+	path = Penetration Testing/Password Cracking/Name-That-Hash
+	url = https://github.com/bee-san/Name-That-Hash.git
+[submodule "Penetration Testing/Post Exploitation/pwncat"]
+	path = Penetration Testing/Post Exploitation/pwncat
+	url = https://github.com/calebstewart/pwncat.git
+[submodule "Penetration Testing/Privilege Escalation/KrbRelayUp"]
+	path = Penetration Testing/Privilege Escalation/KrbRelayUp
+	url = https://github.com/Dec0ne/KrbRelayUp.git
+[submodule "Penetration Testing/Privilege Escalation/PrintSpoofer"]
+	path = Penetration Testing/Privilege Escalation/PrintSpoofer
+	url = https://github.com/itm4n/PrintSpoofer.git
+[submodule "Penetration Testing/Reconnaissance/aquatone"]
+	path = Penetration Testing/Reconnaissance/aquatone
+	url = https://github.com/michenriksen/aquatone.git
+[submodule "Penetration Testing/Reconnaissance/arp-scan"]
+	path = Penetration Testing/Reconnaissance/arp-scan
+	url = https://github.com/royhills/arp-scan.git
+[submodule "Penetration Testing/Reconnaissance/fping"]
+	path = Penetration Testing/Reconnaissance/fping
+	url = https://github.com/schweikert/fping.git
+[submodule "Penetration Testing/Reconnaissance/netdiscover"]
+	path = Penetration Testing/Reconnaissance/netdiscover
+	url = https://github.com/netdiscover-scanner/netdiscover.git
+[submodule "Penetration Testing/Vulnerability Scanning/adversarial-robustness-toolbox"]
+	path = Penetration Testing/Vulnerability Scanning/adversarial-robustness-toolbox
+	url = https://github.com/Trusted-AI/adversarial-robustness-toolbox.git
+[submodule "Penetration Testing/Vulnerability Scanning/cai"]
+	path = Penetration Testing/Vulnerability Scanning/cai
+	url = https://github.com/aliasrobotics/cai.git
+[submodule "Penetration Testing/Vulnerability Scanning/nuclei-templates"]
+	path = Penetration Testing/Vulnerability Scanning/nuclei-templates
+	url = https://github.com/projectdiscovery/nuclei-templates.git
+[submodule "Penetration Testing/Web/Corsy"]
+	path = Penetration Testing/Web/Corsy
+	url = https://github.com/s0md3v/Corsy.git
+[submodule "Penetration Testing/Web/droopescan"]
+	path = Penetration Testing/Web/droopescan
+	url = https://github.com/SamJoan/droopescan.git
+[submodule "Penetration Testing/Web/LoggerPlusPlus"]
+	path = Penetration Testing/Web/LoggerPlusPlus
+	url = https://github.com/nccgroup/LoggerPlusPlus.git
+[submodule "Penetration Testing/Web/param-miner"]
+	path = Penetration Testing/Web/param-miner
+	url = https://github.com/PortSwigger/param-miner.git
+[submodule "Penetration Testing/Wireless/pwnagotchi"]
+	path = Penetration Testing/Wireless/pwnagotchi
+	url = https://github.com/evilsocket/pwnagotchi.git
+[submodule "Privacy and Anonymity/onionshare"]
+	path = Privacy and Anonymity/onionshare
+	url = https://github.com/onionshare/onionshare.git
+[submodule "Reverse Engineering/Deobfuscation/de4dot"]
+	path = Reverse Engineering/Deobfuscation/de4dot
+	url = https://github.com/de4dot/de4dot.git
+[submodule "Reverse Engineering/Firmware/firmware-analysis-toolkit"]
+	path = Reverse Engineering/Firmware/firmware-analysis-toolkit
+	url = https://github.com/attify/firmware-analysis-toolkit.git
+[submodule "Reverse Engineering/Plugins/r2frida"]
+	path = Reverse Engineering/Plugins/r2frida
+	url = https://github.com/nowsecure/r2frida.git
+[submodule "Training and Labs/Lab Builders/DetectionLab"]
+	path = Training and Labs/Lab Builders/DetectionLab
+	url = https://github.com/clong/DetectionLab.git
