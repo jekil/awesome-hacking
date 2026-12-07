@@ -5275,3 +5275,12 @@
 [submodule "Training and Labs/Lab Builders/DetectionLab"]
 	path = Training and Labs/Lab Builders/DetectionLab
 	url = https://github.com/clong/DetectionLab.git
+[submodule "Penetration Testing/Vulnerability Scanning/CVEngine"]
+	path = Penetration Testing/Vulnerability Scanning/CVEngine
+	url = https://github.com/hevnsnt/CVEngine.git
+[submodule "Reverse Engineering/Binary Analysis/fnprint"]
+	path = Reverse Engineering/Binary Analysis/fnprint
+	url = https://github.com/1rhino2/fnprint.git
+[submodule "Social Engineering/gophish-ng"]
+	path = Social Engineering/gophish-ng
+	url = https://github.com/raginx/gophish-ng.git

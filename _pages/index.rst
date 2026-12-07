@@ -619,7 +619,7 @@ Static Analysis
 - `CyberChef <https://gchq.github.io/CyberChef/>`_ - The Cyber Swiss Army Knife: a web app for encoding, decoding, encryption, compression and data analysis.
 - `Detect It Easy <https://github.com/horsicq/Detect-It-Easy>`_ - Program for determining types of files: compilers, packers and protectors.
 - `Didier Stevens Suite <https://github.com/DidierStevens/DidierStevensSuite>`_ - Didier Stevens' tools for analysing malicious documents, PDFs and other files.
-- `DroidDetective <https://github.com/user1342/DroidDetective>`_ - A Python tool for analysing Android applications (APKs) for potential malware related behaviour and configurations. When provided with a path to an application (APK file) Droid Detective will make a prediction (using it's ML model) of if the application is malicious.
+- `DroidDetective <https://github.com/user1342/DroidDetective>`_ - Classifies Android APKs as malicious or benign with a machine learning model trained on their permissions.
 - `FSquaDRA <https://github.com/zyrikby/FSquaDRA>`_ - Fast detection of repackaged Android applications based on the comparison of resource files included into the package.
 - `Floss <https://github.com/fireeye/flare-floss>`_ - FireEye Labs Obfuscated String Solver. Automatically extract obfuscated strings from malware.
 - `Irma <https://github.com/quarkslab/irma>`_ - IRMA is an asynchronous & customizable analysis system for suspicious files.
@@ -725,7 +725,7 @@ OSINT
 - `H8mail <https://github.com/khast3x/h8mail>`_ - Email OSINT and breach hunting tool that queries breach and reconnaissance services.
 - `Holehe <https://github.com/megadose/holehe>`_ - Checks whether an email address is registered on many sites.
 - `Instagram Monitor <https://github.com/misiektoja/instagram_monitor>`_ - Tracks Instagram users' activities, followers and profile changes.
-- `Leaker <https://github.com/vflame6/leaker>`_ - Passive leak enumeration tool.
+- `Leaker <https://github.com/vflame6/leaker>`_ - Searches leak databases for credentials exposed by an email, username, domain, keyword or phone number.
 - `Linkedin2username <https://github.com/initstring/linkedin2username>`_ - Generates username lists for companies from LinkedIn.
 - `Maigret <https://github.com/soxoj/maigret>`_ - Collects a dossier on a person by username from thousands of sites.
 - `MailAccess <https://github.com/KatrielMoses/MailAccess>`_ - Email OSINT tool that checks registration on thousands of platforms.
@@ -1554,6 +1554,7 @@ Vulnerability Scanning
 - `Vuls <https://github.com/future-architect/vuls>`_ - Vulnerability scanner for Linux/FreeBSD, agentless, written in Go.
 - `Vulscan <https://github.com/scipag/vulscan>`_ - Vulnerability scanning with Nmap NSE against offline vulnerability databases.
 - `Watchdog <https://github.com/flipkart-incubator/watchdog>`_ - A Comprehensive Security Scanning and a Vulnerability Management Tool.
+- `cvENGINE <https://github.com/hevnsnt/CVEngine>`_ - Self-hosted external attack surface assessment that matches new CVEs to discovered hosts and validates them with read-only checks.
 
 Web
 ---
@@ -1798,6 +1799,7 @@ Binary Analysis
 - `Ctf_import <https://github.com/docileninja/ctf_import>`_ - Run basic functions from stripped binaries cross platform.
 - `Dr. Taint <https://github.com/toshipiazza/drtaint>`_ - A very WIP DynamoRIO module built on the Dr. Memory Framework to implement taint analysis on ARM.
 - `DynStruct <https://github.com/ampotos/dynStruct>`_ - Reverse engineering tool for automatic structure recovering and memory use analysis based on DynamoRIO and Capstone.
+- `Fnprint <https://1rhino2.github.io/fnprint/>`_ - Matches functions across binaries, compilers and architectures by fingerprinting their behavior through emulation.
 - `Ghidriff <https://github.com/clearbluejar/ghidriff>`_ - Command-line binary diffing engine based on Ghidra.
 - `Grap <https://github.com/QuoSecGmbH/grap>`_ - Define and match graph patterns within binaries.
 - `Hackers-grep <https://github.com/codypierce/hackers-grep>`_ - A utility to search for strings in PE executables including imports, exports, and debug symbols.
@@ -2030,7 +2032,8 @@ Social Engineering
 - `EvilGoPhish <https://github.com/fin3ss3g0d/evilgophish>`_ - Combines evilginx3 and GoPhish for phishing campaigns with MFA bypass.
 - `Evilginx <https://github.com/kgretzky/evilginx2>`_ - Man-in-the-middle phishing framework that captures credentials and session cookies, bypassing 2FA.
 - `FiercePhish <https://github.com/Raikia/FiercePhish>`_ - A full-fledged phishing framework to manage all phishing engagements. It allows you to track separate phishing campaigns, schedule sending of emails, and much more.
-- `GoPhish <https://github.com/gophish/gophish>`_ - Gophish is an open-source phishing toolkit designed for businesses and penetration testers. It provides the ability to quickly and easily setup and execute phishing engagements and security awareness training.
+- `GoPhish <https://github.com/gophish/gophish>`_ - Open-source phishing toolkit for penetration tests and security awareness campaigns.
+- `Gophish-NG <https://raginx.github.io/gophish-ng/>`_ - Maintained and security-hardened fork of GoPhish with teams, auditor role and updated dependencies.
 - `King Phisher <https://github.com/CrimsonForge-io/king-phisher>`_ - Phishing campaign toolkit.
 - `Microsoft365_devicePhish <https://github.com/optiv/Microsoft365_devicePhish>`_ - A proof-of-concept script to conduct a phishing attack abusing Microsoft 365 OAuth Authorization Flow.
 - `Modlishka <https://github.com/drk1wi/Modlishka>`_ - Reverse Proxy. Phishing NG.
