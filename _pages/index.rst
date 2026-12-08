@@ -824,6 +824,7 @@ Active Directory
 - `RustHound <https://github.com/NH-RED-TEAM/RustHound>`_ - Active Directory data ingestor for BloodHound written in Rust.
 - `SCCMHunter <https://github.com/garrettfoster13/sccmhunter>`_ - Finds, profiles and attacks SCCM assets in an Active Directory domain.
 - `Sam-the-admin <https://github.com/WazeHell/sam-the-admin>`_ - Exploiting CVE-2021-42278 and CVE-2021-42287 to impersonate DA from standard domain user.
+- `Sharefinder <https://github.com/vflame6/sharefinder>`_ - Network share discovery tool that enumerates shares, permissions and files in networks and Active Directory domains.
 - `SharpDomainSpray <https://github.com/HunnicCyber/SharpDomainSpray>`_ - Basic password spraying tool for internal tests and red teaming.
 - `SharpHound <https://github.com/SpecterOps/SharpHound>`_ - C# Data Collector for BloodHound
 - `SharpShares <https://github.com/mitchmoser/SharpShares>`_ - Enumerates accessible network shares in a domain.
