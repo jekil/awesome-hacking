@@ -5284,3 +5284,75 @@
 [submodule "Social Engineering/gophish-ng"]
 	path = Social Engineering/gophish-ng
 	url = https://github.com/raginx/gophish-ng.git
+[submodule "Code Auditing/Secrets/leaktap"]
+	path = Code Auditing/Secrets/leaktap
+	url = https://github.com/vssinghh/leaktap.git
+[submodule "Code Auditing/Static Analysis/cybedefend"]
+	path = Code Auditing/Static Analysis/cybedefend
+	url = https://github.com/CybeDefend/cybedefend.git
+[submodule "Defensive Security/Cloud Security/compass"]
+	path = Defensive Security/Cloud Security/compass
+	url = https://github.com/beamreach-ai/compass.git
+[submodule "Defensive Security/Network Defense/proxea"]
+	path = Defensive Security/Network Defense/proxea
+	url = https://github.com/proxea/proxea.git
+[submodule "Defensive Security/Network Defense/xdefend"]
+	path = Defensive Security/Network Defense/xdefend
+	url = https://github.com/xtarwall/xdefend.git
+[submodule "Forensics/Disk and File/starshield-forensics"]
+	path = Forensics/Disk and File/starshield-forensics
+	url = https://github.com/Ziqi/starshield-forensics.git
+[submodule "Forensics/Network Forensics/capsight"]
+	path = Forensics/Network Forensics/capsight
+	url = https://github.com/ZeroVectorLabs/capsight.git
+[submodule "Forensics/Network Forensics/Fnet"]
+	path = Forensics/Network Forensics/Fnet
+	url = https://github.com/fyfhcgch/Fnet.git
+[submodule "Honeypot/Network Services/toolkit"]
+	path = Honeypot/Network Services/toolkit
+	url = https://github.com/kotivahdit/toolkit.git
+[submodule "Honeypot/Platforms and Analysis/decoy-kit"]
+	path = Honeypot/Platforms and Analysis/decoy-kit
+	url = https://github.com/falsetrailhq/decoy-kit.git
+[submodule "Honeypot/Platforms and Analysis/honeytokens-as-code"]
+	path = Honeypot/Platforms and Analysis/honeytokens-as-code
+	url = https://github.com/Dradradre/honeytokens-as-code.git
+[submodule "Honeypot/Platforms and Analysis/Lure"]
+	path = Honeypot/Platforms and Analysis/Lure
+	url = https://github.com/SilentMesh-Systems/Lure.git
+[submodule "Honeypot/Web Applications/turingpot"]
+	path = Honeypot/Web Applications/turingpot
+	url = https://github.com/tracebit-com/turingpot.git
+[submodule "Penetration Testing/Evasion/hARMless"]
+	path = Penetration Testing/Evasion/hARMless
+	url = https://github.com/litemars/hARMless.git
+[submodule "Penetration Testing/Reconnaissance/rua-tool"]
+	path = Penetration Testing/Reconnaissance/rua-tool
+	url = https://github.com/joegarbett/rua-tool.git
+[submodule "Penetration Testing/Reporting/scanfuse"]
+	path = Penetration Testing/Reporting/scanfuse
+	url = https://github.com/gencay-e/scanfuse.git
+[submodule "Penetration Testing/Vulnerability Scanning/openness"]
+	path = Penetration Testing/Vulnerability Scanning/openness
+	url = https://github.com/s4e-io/openness.git
+[submodule "Privacy and Anonymity/maily"]
+	path = Privacy and Anonymity/maily
+	url = https://github.com/stormsia/maily.git
+[submodule "Reverse Engineering/Binary Analysis/rea"]
+	path = Reverse Engineering/Binary Analysis/rea
+	url = https://github.com/morluto/rea.git
+[submodule "Reverse Engineering/Deobfuscation/deoptfuscator"]
+	path = Reverse Engineering/Deobfuscation/deoptfuscator
+	url = https://github.com/Gyoonus/deoptfuscator.git
+[submodule "Threat Intelligence/bearbuilds-honeynet"]
+	path = Threat Intelligence/bearbuilds-honeynet
+	url = https://github.com/beartester34/bearbuilds-honeynet.git
+[submodule "Training and Labs/CTF Platforms/opencyberrange"]
+	path = Training and Labs/CTF Platforms/opencyberrange
+	url = https://github.com/syntaxoverride/opencyberrange.git
+[submodule "Training and Labs/Lab Builders/cyris"]
+	path = Training and Labs/Lab Builders/cyris
+	url = https://github.com/cyb3rlab/cyris.git
+[submodule "Training and Labs/Lab Builders/range42"]
+	path = Training and Labs/Lab Builders/range42
+	url = https://github.com/range42/range42.git

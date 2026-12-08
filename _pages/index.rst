@@ -47,6 +47,7 @@ Secrets
 - `Talisman <https://github.com/thoughtworks/talisman>`_ - Pre-commit hook that blocks suspicious changes such as tokens, passwords and private keys.
 - `TravisLeaks <https://github.com/Shashank-In/TravisLeaks>`_ - A tool to find sensitive keys and passwords in Travis logs.
 - `TruffleHog <https://github.com/dxa4481/truffleHog>`_ - Searches through git repositories for high entropy strings, digging deep into commit history.
+- `leaktap <https://vssinghh.github.io/leaktap/>`_ - Finds and scrubs secrets leaked in the local transcripts of AI coding agents and blocks outgoing keys in live agent and MCP sessions.
 
 Static Analysis
 ---------------
@@ -57,6 +58,7 @@ Static Analysis
 - `Bearer <https://github.com/Bearer/bearer>`_ - Code security scanner (SAST) that finds and prioritizes security and privacy risks.
 - `Brakeman <http://brakemanscanner.org>`_ - A static analysis security vulnerability scanner for Ruby on Rails applications.
 - `CodeQL <https://codeql.github.com>`_ - Semantic code analysis engine that queries code as data to find vulnerabilities.
+- `CybeDefend <https://cybedefend.com>`_ - Self-hosted application security platform run from a coding agent, combining open source scanners with an AI scanner that proves each flaw with an exploit test.
 - `Dawnscanner <https://github.com/thesp0nge/dawnscanner>`_ - Static analysis security scanner for Ruby web applications (Sinatra, Padrino, Rails).
 - `Detekt <https://github.com/detekt/detekt>`_ - A static code analysis tool for the Kotlin programming language.
 - `DevSkim <https://github.com/microsoft/DevSkim>`_ - IDE plugins and analyzers that provide security linting.
@@ -137,6 +139,7 @@ Cloud Security
 - `CloudMapper <https://github.com/duo-labs/cloudmapper>`_ - CloudMapper helps you analyze your Amazon Web Services (AWS) environments.
 - `CloudSploit <https://github.com/aquasecurity/cloudsploit>`_ - Cloud security posture management for AWS, Azure, GCP and Oracle Cloud.
 - `Cloudsplaining <https://github.com/salesforce/cloudsplaining>`_ - AWS IAM security assessment that identifies violations of least privilege.
+- `Compass <https://github.com/beamreach-ai/compass>`_ - Maps an AWS account to the Terraform that manages it, plants honeytokens and responds to their use, and opens pull requests for unmanaged resources and CVE fixes.
 - `Dockle <https://github.com/goodwithtech/dockle>`_ - Container image linter for security and Dockerfile best practices.
 - `ElectricEye <https://github.com/jonrau1/ElectricEye>`_ - Multi-cloud and SaaS security posture management and attack surface monitoring.
 - `Falco <https://falco.org>`_ - Cloud native runtime security that detects threats in hosts, containers and Kubernetes.
@@ -222,7 +225,9 @@ Network Defense
 - `Mignis <https://github.com/secgroup/Mignis>`_ - A semantic based tool for firewall configuration. It is designed to help writing iptables rules using an more human-readable syntax, without restricting iptables functionalities.
 - `OpenRASP <https://github.com/baidu/openrasp>`_ - Runtime application self-protection solution by Baidu.
 - `Pi-hole <https://github.com/pi-hole/pi-hole>`_ - A DNS sinkhole that protects your devices from unwanted content, without installing any client-side software.
+- `Proxea <https://proxea.dev>`_ - Self-hosted reverse proxy with a WAF, behavior scoring, honeypot paths and nftables bans, whose denials look like a stock nginx 404.
 - `UUSEC WAF <https://github.com/Safe3/uusec-waf>`_ - Web application firewall and API security gateway.
+- `XDefend <https://xtarwall.com/security/>`_ - In-app request guard for Node and Cloudflare Workers that blocks known attacks, SSRF and secret-file probes, and plants decoy routes and canary keys.
 
 Phishing Detection
 ------------------
@@ -303,6 +308,7 @@ Disk and File
 - `TestDisk <https://www.cgsecurity.org/wiki/TestDisk>`_ - Recovers lost partitions and repairs boot sectors; includes PhotoRec, which carves files from damaged disks and memory cards.
 - `Truehunter <https://github.com/adoreste/truehunter>`_ - The goal of Truehunter is to detect encrypted containers using a fast and memory efficient approach without any external dependencies for ease of portability.
 - `WinHex <http://www.winhex.com/winhex/>`_ - A hexadecimal editor, helpful in the realm of computer forensics, data recovery, low-level data processing, and IT security.
+- `starshield-forensics <https://github.com/Ziqi/starshield-forensics>`_ - Offline, read-only DFIR toolkit that carves Chromium and Electron LevelDB stores and inspects PDF, PNG and JPEG containers, with a CLI and an MCP server.
 
 Incident Response
 -----------------
@@ -387,8 +393,10 @@ Network Forensics
 -----------------
 
 - `CapTipper <https://github.com/omriher/CapTipper>`_ - A python tool to analyze, explore and revive HTTP malicious traffic.
+- `Capsight <https://zerovectorlabs.github.io/capsight/>`_ - Browser-based PCAP analyzer with threat detection mapped to MITRE ATT&CK, attack-flow reconstruction, a network map and extraction of files and credentials.
 - `Dnslog <https://github.com/stamparm/dnslog>`_ - Minimalistic DNS logging tool.
 - `Dshell <https://github.com/USArmyResearchLab/Dshell>`_ - A network forensic analysis framework.
+- `Fnet <https://fyfhcgch.github.io/Fnet/>`_ - CTF and network forensics toolkit that analyzes pcap captures and text logs to recover flags, credentials, files and decrypted traffic, with a local WebUI and a CLI.
 - `Joy <https://github.com/cisco/joy>`_ - A package for capturing and analyzing network flow data and intraflow data, for network research, forensics, and security monitoring.
 - `NFStream <https://github.com/nfstream/nfstream>`_ - Flexible network data analysis framework.
 - `Netcap <https://github.com/dreadl0ck/netcap>`_ - Framework for secure and scalable network traffic analysis.
@@ -463,6 +471,7 @@ Network Services
 - `Honeyd <http://www.honeyd.org>`_ - Create a virtual honeynet.
 - `Honeypot <https://github.com/Shmakov/Honeypot>`_ - Low interaction honeypot that displays real time attacks.
 - `Kippo <https://github.com/desaster/kippo>`_ - A medium interaction SSH honeypot designed to log brute force attacks and, most importantly, the entire shell interaction performed by the attacker.
+- `Kotivahdit toolkit <https://github.com/kotivahdit/toolkit>`_ - Dependency-free honeypot traps: telnet and silent tarpits, web and Docker API traps, a detection-resistant LLM honeypot shim and a phishing watch on Certificate Transparency.
 - `MTPot <https://github.com/Cymmetria/MTPot>`_ - Open Source Telnet Honeypot.
 - `Mailoney <https://github.com/awhitehatter/mailoney>`_ - A SMTP Honeypot I wrote just to have fun learning Python.
 - `MongoDB-HoneyProxy <https://github.com/Plazmaz/MongoDB-HoneyProxy>`_ - A honeypot proxy for mongodb. When run, this will proxy and log all traffic to a dummy mongodb server.
@@ -484,8 +493,10 @@ Platforms and Analysis
 - `GreedyBear <https://github.com/honeynet/GreedyBear>`_ - The project goal is to extract data of the attacks detected by a TPOT or a cluster of them and to generate some feeds that can be used to prevent and detect attacks.
 - `HASSH <https://github.com/salesforce/hassh>`_ - SSH client and server fingerprinting method by Salesforce.
 - `HFish <https://hfish.io/>`_ - A cross platform honeypot platform developed based on golang, which has been meticulously built for enterprise security.
+- `Honeytokens as Code <https://github.com/Dradradre/honeytokens-as-code>`_ - MCP server, agent skill and CLI that let AI coding agents plant AWS canary keys and webhook honeytokens in repositories and alert when they are used.
 - `Kippo-graph <https://github.com/ikoniaris/kippo-graph>`_ - Visualize statistics from a Kippo SSH honeypot.
 - `Koney <https://github.com/dynatrace-oss/koney>`_ - Koney is a Kubernetes operator that enables you to define so-called deception policies for your cluster. Koney automates the setup, rotation, and teardown of honeytokens and fake API endpoints, and uses eBPF to detect, log, and forward alerts when your traps have been accessed.
+- `Lure <https://silentmesh.me/lure/>`_ - Plants fake credentials on a network and alerts when an attacker tries to use one, with a CLI, a local dashboard and an MCP server.
 - `MHN <https://github.com/pwnlandia/mhn>`_ - Modern Honey Network: deploys and manages honeypots and collects their data.
 - `Maildb <https://github.com/kevthehermit/Maildb>`_ - Python Web App to Parse and Track Email and http Pcap Files.
 - `Mnemosyne <https://github.com/johnnykv/mnemosyne>`_ - A normalizer for honeypot data; supports Dionaea.
@@ -493,6 +504,7 @@ Platforms and Analysis
 - `SpamScope <https://github.com/SpamScope/spamscope>`_ - Fast Advanced Spam Analysis Tool.
 - `T-Pot <https://github.com/dtag-dev-sec/tpotce>`_ - The All In One Honeypot Platform.
 - `Tango <https://github.com/aplura/Tango>`_ - Honeypot Intelligence with Splunk.
+- `decoy-kit <https://falsetrailhq.github.io/decoy-kit/>`_ - Generates inert decoy files such as .env, kubeconfig, MCP config, git and npm credentials and SSH config that alert on a domain you control, with a self-hosted listener.
 
 Web Applications
 ----------------
@@ -514,6 +526,7 @@ Web Applications
 - `Snare <https://github.com/mushorg/snare>`_ - Super Next generation Advanced Reactive honEypot
 - `StrutsHoneypot <https://github.com/Cymmetria/StrutsHoneypot>`_ - Struts Apache 2 based honeypot as well as a detection module for Apache 2 servers.
 - `Tanner <https://github.com/mushorg/tanner>`_ - A remote data analysis and classification service to evaluate HTTP requests and composing the response then served by SNARE. TANNER uses multiple application vulnerability type emulation techniques when providing responses for SNARE. In addition, TANNER provides Dorks for SNARE powering its luring capabilities.
+- `TuringPot <https://github.com/tracebit-com/turingpot>`_ - Web honeypot that spots autonomous AI offensive agents by timing how fast visitors solve its puzzles, logging source IPs and JA4 fingerprints.
 - `Wordpot <https://github.com/gbrindisi/wordpot>`_ - A WordPress Honeypot.
 - `Wp-smart-honeypot <https://github.com/freak3dot/wp-smart-honeypot>`_ - WordPress plugin to reduce comment spam with a smarter honeypot.
 
@@ -994,6 +1007,7 @@ Evasion
 - `SysWhispers <https://github.com/jthuraisamy/SysWhispers#syswhispers>`_ - AV/EDR evasion via direct system calls.
 - `SysWhispers3 <https://github.com/klezVirus/SysWhispers3>`_ - AV/EDR evasion via direct and indirect system calls.
 - `Veil Framework <https://www.veil-framework.com>`_ - A tool designed to generate metasploit payloads that bypass common anti-virus solutions.
+- `hARMless <https://github.com/litemars/hARMless>`_ - ELF packer and in-memory loader for ARM64 and x86-64 Linux binaries, with AES-256-GCM encryption and a polymorphic stub for EDR evasion research.
 
 Exploit Development
 -------------------
@@ -1448,6 +1462,7 @@ Reconnaissance
 - `Zmap <https://zmap.io>`_ - An open-source network scanner that enables researchers to easily perform Internet-wide network studies.
 - `dnsReaper <https://github.com/punk-security/dnsReaper>`_ - Subdomain takeover tool for attackers, bug bounty hunters and blue teams.
 - `reNgine <https://github.com/yogeshojha/rengine>`_ - Automated reconnaissance framework for web applications.
+- `rua-tool <https://github.com/joegarbett/rua-tool>`_ - Finds domains whose DMARC rua and ruf report addresses point at expired, registrable domains, and spiders websites to discover more of them.
 
 Reporting
 ---------
@@ -1461,6 +1476,7 @@ Reporting
 - `SysReptor <https://github.com/Syslifters/sysreptor>`_ - Customizable pentest reporting platform.
 - `VECTR <https://github.com/SecurityRiskAdvisors/VECTR>`_ - A tool that facilitates tracking of your red and blue team testing activities to measure detection and prevention capabilities across different attack scenarios.
 - `WriteHat <https://github.com/blacklanternsecurity/writehat>`_ - A reporting tool which removes Microsoft Word (and many hours of suffering) from the reporting process. Markdown --> HTML --> PDF. Created by penetration testers, for penetration testers - but can be used to generate any kind of report.
+- `scanfuse <https://github.com/gencay-e/scanfuse>`_ - Offline CLI that merges and deduplicates findings from Nmap, Nuclei, ZAP, Burp, Nessus, Trivy, Semgrep and other scanners into unified Markdown, HTML, JSON, CSV, SARIF or PDF reports.
 
 TLS
 ---
@@ -1555,6 +1571,7 @@ Vulnerability Scanning
 - `Vulscan <https://github.com/scipag/vulscan>`_ - Vulnerability scanning with Nmap NSE against offline vulnerability databases.
 - `Watchdog <https://github.com/flipkart-incubator/watchdog>`_ - A Comprehensive Security Scanning and a Vulnerability Management Tool.
 - `cvENGINE <https://github.com/hevnsnt/CVEngine>`_ - Self-hosted external attack surface assessment that matches new CVEs to discovered hosts and validates them with read-only checks.
+- `openness <https://getopenness.com>`_ - Agentless credentialed vulnerability scanner for Linux and Windows servers that matches installed packages against vendor security data, with evidence for every finding.
 
 Web
 ---
@@ -1763,6 +1780,7 @@ Privacy and Anonymity
 - `KeePassXC <https://keepassxc.org>`_ - Cross-platform community-driven port of the KeePass password manager.
 - `Libsignal-service-java <https://github.com/whispersystems/libsignal-service-java/>`_ - A Java/Android library for communicating with the Signal messaging service.
 - `MAT2 <https://github.com/jvoisin/mat2>`_ - Metadata removal tool for many file formats.
+- `Maily <https://stormsia.github.io/maily/>`_ - Aggregates several disposable email providers behind one REST API and Python client, with automatic extraction of verification codes.
 - `Nipe <https://github.com/GouveaHeitor/nipe>`_ - A script to make Tor Network your default gateway.
 - `OnionShare <https://onionshare.org>`_ - Shares files, hosts websites and chats anonymously over Tor.
 - `OpenSnitch <https://github.com/evilsocket/opensnitch>`_ - Interactive application firewall for GNU/Linux, inspired by Little Snitch.
@@ -1818,6 +1836,7 @@ Binary Analysis
 - `Protobuf-inspector <https://github.com/jmendeth/protobuf-inspector>`_ - Tool to reverse-engineer Protocol Buffers with unknown definition.
 - `PyBFD <https://github.com/Groundworkstech/pybfd/>`_ - Python interface to the GNU Binary File Descriptor (BFD) library.
 - `Python-idb <https://github.com/williballenthin/python-idb>`_ - Pure Python parser and analyzer for IDA Pro database files (.idb).
+- `REA <https://rea.tools>`_ - Reverse Engineer Anything: connects AI coding agents to tools that inspect native binaries, JavaScript and Electron apps, .NET assemblies and websites, also usable from the terminal.
 - `Rarvmtools <https://github.com/taviso/rarvmtools>`_ - This is a basic toolchain for the RarVM, a virtual machine included with the popular WinRAR compression suite. Rar includes a VM to support custom data transformations to improve data redundancy, and thus improve compression ratios. However, it also represents a widely deployed machine architecture about which very little is known...that is just too tempting a target for exploration to ignore.
 - `Redress <https://github.com/goretk/redress>`_ - Analyses stripped Go binaries.
 - `Triton <https://github.com/JonathanSalwan/Triton>`_ - Triton is a Dynamic Binary Analysis (DBA) framework. It provides internal components like a Dynamic Symbolic Execution (DSE) engine, a dynamic taint engine, AST representations of the x86, x86-64, ARM32 and AArch64 Instructions Set Architecture (ISA), SMT simplification passes, an SMT solver interface and, the last but not least, Python bindings.
@@ -1908,6 +1927,7 @@ Deobfuscation
 
 - `Bone Density <https://github.com/nesrak1/bonedensity>`_ - Python deobfuscation tool.
 - `ClassNameDeobfuscator <https://github.com/HamiltonianCycle/ClassNameDeobfuscator>`_ - Simple script to parse through the .smali files produced by apktool and extract the .source annotation lines.
+- `Deoptfuscator <https://github.com/Gyoonus/deoptfuscator>`_ - Removes counter-based opaque predicates from Android apps with a proof for each removal, as a Redex pass, a CLI and an MCP server.
 - `IlluminateJs <https://github.com/geeksonsecurity/illuminatejs>`_ - A static javascript deobfuscator aimed to help analyst understand obfuscated and potentially malicious JavaScript Code. Consider it like JSDetox (the static part), but on steroids.
 - `Simplify <https://github.com/CalebFenton/simplify>`_ - Generic Android Deobfuscator.
 - `Synchrony <https://github.com/relative/synchrony>`_ - Javascript-obfuscator cleaner & deobfuscator.
@@ -2054,6 +2074,7 @@ Threat Intelligence
 - `ATT&CK Navigator <https://github.com/mitre-attack/attack-navigator>`_ - Web app to annotate and explore ATT&CK matrices.
 - `Attackintel <https://github.com/gr4ym4ntx/attackintel>`_ - A python script to query the MITRE ATT&CK API for tactics, techniques, mitigations, & detection methods for specific threat groups.
 - `Automater <https://github.com/1aN0rmus/TekDefense-Automater>`_ - IP, URL and hash OSINT analysis against multiple sources.
+- `Bear Builds Honeynet <https://github.com/beartester34/bearbuilds-honeynet>`_ - One year of honeypot telemetry from a single VPS, with attack events, credential wordlists, IP blocklists and probes of exposed AI and developer tools.
 - `CTIDiagram <https://github.com/hugo-glez/ctidiagram>`_ - Making attack flow diagrams in an standar way.
 - `DeTTECT <https://github.com/rabobank-cdc/DeTTECT>`_ - Scores and maps detection and visibility coverage to MITRE ATT&CK.
 - `DeepdarkCTI <https://github.com/fastfire/deepdarkCTI>`_ - The aim of this project is to collect the sources, present in the Deep and Dark web, which can be useful in Cyber Threat Intelligence contexts.
@@ -2097,6 +2118,7 @@ CTF Platforms
 - `LibreCTF <https://github.com/easyctf/librectf>`_ - CTF in a box. Minimal setup required.
 - `Mellivora <https://github.com/Nakiami/mellivora>`_ - A CTF engine written in PHP.
 - `NightShade <https://github.com/UnrealAkama/NightShade>`_ - A simple security CTF framework.
+- `OpenCyberRange <https://github.com/syntaxoverride/opencyberrange>`_ - Self-hosted cybersecurity training platform that runs hands-on exercises in isolated Docker containers reached over WireGuard, with tracks, courses and flag scoring.
 - `Root the Box <https://github.com/moloch--/RootTheBox>`_ - CTF scoreboard and game manager.
 - `Scorebot <https://github.com/legitbs/scorebot>`_ - Platform for CTFs by Legitbs (Defcon).
 
@@ -2108,11 +2130,13 @@ Lab Builders
 - `Atomic Red Team <https://github.com/redcanaryco/atomic-red-team>`_ - Small, portable detection tests mapped to MITRE ATT&CK.
 - `Attack_range <https://github.com/splunk/attack_range>`_ - A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk
 - `BadBlood <https://github.com/davidprowe/BadBlood>`_ - Fills a Microsoft Active Directory Domain with a structure and thousands of objects. The output of the tool is a domain similar to a domain in the real world. After BadBlood is ran on a domain, security analysts and engineers can practice using tools to gain an understanding and prescribe to securing Active Directory.
+- `CyRIS <https://github.com/cyb3rlab/cyris>`_ - Cyber Range Instantiation System: automates the creation and management of cybersecurity training environments from a YAML description.
 - `DetectionLab <https://github.com/clong/DetectionLab>`_ - Builds a Windows domain lab with logging and security tooling preinstalled, for detection research.
 - `GOAD <https://github.com/Orange-Cyberdefense/GOAD>`_ - A pentest active directory LAB project. The purpose of this lab is to give pentesters a vulnerable Active directory environment ready to use to practice usual attack techniques.
 - `Invoke-AtomicRedTeam <https://github.com/redcanaryco/invoke-atomicredteam>`_ - PowerShell module to execute Atomic Red Team tests.
 - `JuliaRT <https://github.com/iknowjason/juliart>`_ - Automated AD Pentest Lab Deployment in the Cloud: IaC Terraform and Ansible Playbook templates for deploying an Active Directory Domain in Azure.
 - `LudusHound <https://github.com/bagelByt3s/LudusHound>`_ - A tool for red and blue teams that transforms BloodHound data into a fully functional, Active Directory replica environment via Ludus for controlled testing.
+- `RANGE42 <https://www.range42.lu>`_ - Modular cyber range platform built on Proxmox and Ansible that deploys reproducible offensive, defensive and hybrid training environments as code.
 - `Sadcloud <https://github.com/nccgroup/sadcloud>`_ - A tool for standing up (and tearing down!) purposefully insecure cloud infrastructure.
 - `Vulnerable-AD <https://github.com/safebuffer/vulnerable-AD>`_ - Create a vulnerable active directory that's allowing you to test most of the active directory attacks in a local lab.
 
