@@ -925,6 +925,7 @@ Credential Access
 - `Bad-Pdf <https://github.com/deepzec/Bad-Pdf>`_ - Steals Net-NTLM hashes with crafted PDF files.
 - `BruteSpray <https://github.com/x90skysn3k/brutespray>`_ - Multi-protocol credential brute-forcer driven by Nmap, Nessus and Nexpose output.
 - `BruteX <https://github.com/1N3/BruteX>`_ - Automatically brute forces all services running on a target.
+- `Bruter <https://github.com/vflame6/bruter>`_ - Network services brute-forcer for more than 50 protocols, driven by Nmap, Nessus and Nexpose scan files, with checks for default credentials and unauthenticated access.
 - `Cameradar <https://github.com/Ullaakut/cameradar>`_ - Discovers and brute forces RTSP video surveillance cameras.
 - `Changeme <https://github.com/ztgrace/changeme>`_ - Default credential scanner.
 - `CredCrack <https://github.com/gojhonny/CredCrack>`_ - A fast and stealthy credential harvester.
