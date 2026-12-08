@@ -5356,3 +5356,6 @@
 [submodule "Training and Labs/Lab Builders/range42"]
 	path = Training and Labs/Lab Builders/range42
 	url = https://github.com/range42/range42.git
+[submodule "Penetration Testing/Credential Access/bruter"]
+	path = Penetration Testing/Credential Access/bruter
+	url = https://github.com/vflame6/bruter.git
