@@ -773,6 +773,7 @@ OSINT
 - `Trape <https://github.com/jofpin/trape>`_ - People tracker on the internet for OSINT research.
 - `Twint <https://github.com/twintproject/twint>`_ - Twitter scraping tool that does not use the Twitter API.
 - `Urlhunter <https://github.com/utkusen/urlhunter>`_ - Searches URLs exposed through shortener services.
+- `UserSearch <https://usersearch.com/>`_ - Hosted username, email and phone research across integrated public and premium data sources. Some username searches need no account; full access requires an account and premium data is paid.
 - `Waybackpack <https://github.com/jsvine/waybackpack>`_ - Downloads the entire Wayback Machine archive for a given URL.
 - `WhatBreach <https://github.com/Ekultek/WhatBreach>`_ - Finds breached emails, databases and pastes.
 - `WhatsMyName <https://github.com/WebBreacher/WhatsMyName>`_ - Data set and tool to enumerate usernames across hundreds of websites.
