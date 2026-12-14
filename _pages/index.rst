@@ -516,6 +516,7 @@ Web Applications
 - `Glastopf <https://github.com/mushorg/glastopf>`_ - Web Application Honeypot.
 - `HellPot <https://github.com/yunginnanet/HellPot>`_ - HTTP tarpit that punishes unruly bots with endless content.
 - `HonnyPotter <https://github.com/MartinIngesen/HonnyPotter>`_ - A WordPress login honeypot for collection and analysis of failed login attempts.
+- `iis-honeypot <https://github.com/gncnpk/nemesiis-honeypot>`_ - Low-interaction IIS honeypot for NemesIIS CVE-2026-142748 probes. Logs requests as JSON, optional AbuseIPDB, Spamhaus, and OTX reporting.
 - `Krawl <https://github.com/BlessedRebuS/Krawl>`_ - Web deception server that creates fake vulnerable applications to trap crawlers and attackers.
 - `Log4Pot <https://github.com/thomaspatzke/Log4Pot>`_ - A honeypot for the Log4Shell vulnerability (CVE-2021-44228).
 - `Nodepot <https://github.com/schmalle/Nodepot>`_ - A nodejs web application honeypot.
