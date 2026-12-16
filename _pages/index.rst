@@ -2173,6 +2173,7 @@ Vulnerable Applications
 - `OWASP WrongSecrets <https://github.com/OWASP/wrongsecrets>`_ - With this app, we have packed various ways of how to not store your secrets. These can help you to realize whether your secret management is ok. The challenge is to find all the different secrets by means of various tools and techniques.
 - `OWASP-SKF <https://github.com/blabla1337/skf-flask>`_ - The OWASP Security Knowledge Framework is an open source web application that explains secure coding principles in multiple programming languages.
 - `OopsSec Store <https://github.com/kOaDT/oss-oopssec-store>`_ - Deliberately vulnerable Next.js e-commerce for web security training and CTF use.
+- `Ratchet Station <https://github.com/Curtis-Thomas/ratchet-station>`_ - Deliberately vulnerable web app with a live target: one flag per OWASP Top 10 (2025) category, patched after each first blood and shipped harder as the next version.
 - `RopeyTasks <https://github.com/continuumsecurity/RopeyTasks>`_ - Deliberately vulnerable web application.
 - `Security Ninjas <https://hub.docker.com/r/opendns/security-ninjas/>`_ - An Open Source Application Security Training Program.
 - `ServerlessGoat <https://github.com/OWASP/Serverless-Goat>`_ - Deliberately vulnerable serverless application by OWASP.
