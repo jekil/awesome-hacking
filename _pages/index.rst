@@ -243,7 +243,6 @@ Phishing Detection
 Distributions
 =============
 
-- `Android Tamer <https://androidtamer.com>`_ - Virtual / Live Platform for Android Security professionals.
 - `Androl4b <https://github.com/sh4hin/Androl4b>`_ - A Virtual Machine For Assessing Android applications, Reverse Engineering and Malware Analysis.
 - `ArchStrike <https://archstrike.org>`_ - An Arch Linux repository for security professionals and enthusiasts.
 - `BOSSLive <https://bosslinux.in>`_ - An Indian GNU/Linux distribution developed by CDAC and is customized to suit Indian's digital environment. It supports most of the Indian languages.
@@ -251,7 +250,6 @@ Distributions
 - `BlackArch <https://www.blackarch.org>`_ - Arch Linux-based distribution for penetration testers and security researchers.
 - `CAINE <https://www.caine-live.net>`_ - Computer Aided INvestigative Environment, a digital forensics Linux distribution.
 - `Commando-vm <https://github.com/fireeye/commando-vm>`_ - Complete Mandiant Offensive VM (Commando VM), the first full Windows-based penetration testing virtual machine distribution. The security community recognizes Kali Linux as the go-to penetration testing platform for those that prefer Linux. Commando VM is for penetration testers that prefer Windows.
-- `DEFT Linux <http://www.deftlinux.net>`_ - Suite dedicated to incident response and digital forensics.
 - `FLARE <https://github.com/fireeye/flare-vm>`_ - A fully customizable, Windows-based security distribution for malware analysis, incident response, penetration testing, etc.
 - `Fedora Security Lab <https://labs.fedoraproject.org/en/security/>`_ - A safe test environment to work on security auditing, forensics, system rescue and teaching security testing methodologies in universities and other organizations.
 - `Kali <https://www.kali.org>`_ - A Linux distribution designed for digital forensics and penetration testing.
@@ -456,6 +454,7 @@ Network Services
 
 - `Amun <https://github.com/zeroq/amun>`_ - Amun was the first python-based low-interaction honeypot, following the concepts of Nepenthes but extending it with more sophisticated emulation and easier maintenance.
 - `Bluepot <https://github.com/andrewmichaelsmith/bluepot>`_ - Bluetooth Honeypot.
+- `CUPSpot <https://github.com/referefref/cupspot-2024-47177>`_ - Honeypot that advertises a fake CUPS printer and logs exploitation attempts of CVE-2024-47177 (FoomaticRIPCommandLine command injection).
 - `Cowrie <https://www.cowrie.org>`_ - SSH honeypot, based on Kippo.
 - `DECEIVE <https://github.com/splunk/DECEIVE>`_ - DECeption with Evaluative Integrated Validation Engine (DECEIVE): Let an LLM do all the hard honeypot work!
 - `Dionaea <https://github.com/DinoTools/dionaea>`_ - Honeypot designed to trap malware.
@@ -479,6 +478,7 @@ Network Services
 - `NoSQLPot <https://github.com/torque59/nosqlpot>`_ - The NoSQL Honeypot Framework.
 - `OpenCanary <http://opencanary.org/>`_ - A daemon that runs several canary versions of services that alerts when a service is (ab)used.
 - `SSH Honeypot <https://github.com/droberson/ssh-honeypot>`_ - Fake sshd that logs IP addresses, usernames and passwords.
+- `SSH-Honey-Gateway <https://github.com/referefref/ssh-honey-gateway>`_ - SSH proxy that forwards connections using lure credentials to a honeypot and all others to the real server, logging every lure use.
 - `Shiva <https://github.com/shiva-spampot/shiva>`_ - Spam Honeypot with Intelligent Virtual Analyzer, is an open but controlled relay Spam Honeypot (SpamPot), built on top of Lamson Python framework, with capability of collecting and analyzing all spam thrown at it.
 - `Sshesame <https://github.com/jaksi/sshesame>`_ - SSH honeypot that lets anyone in and logs their activity.
 - `Twisted-honeypots <https://github.com/lanjelot/twisted-honeypots>`_ - SSH, FTP and Telnet honeypots based on Twisted.
@@ -501,6 +501,7 @@ Platforms and Analysis
 - `Maildb <https://github.com/kevthehermit/Maildb>`_ - Python Web App to Parse and Track Email and http Pcap Files.
 - `Mnemosyne <https://github.com/johnnykv/mnemosyne>`_ - A normalizer for honeypot data; supports Dionaea.
 - `OWASP-Honeypot <https://github.com/zdresearch/OWASP-Honeypot>`_ - An open source software in Python language which designed for creating honeypot and honeynet in an easy and secure way.
+- `Sinon <https://github.com/referefref/sinon>`_ - Automated burn-in of Windows deception hosts: simulates user activity, generates content with AI and plants lures such as credentials, SSH keys and API keys.
 - `SpamScope <https://github.com/SpamScope/spamscope>`_ - Fast Advanced Spam Analysis Tool.
 - `T-Pot <https://github.com/dtag-dev-sec/tpotce>`_ - The All In One Honeypot Platform.
 - `Tango <https://github.com/aplura/Tango>`_ - Honeypot Intelligence with Splunk.
@@ -518,7 +519,9 @@ Web Applications
 - `HonnyPotter <https://github.com/MartinIngesen/HonnyPotter>`_ - A WordPress login honeypot for collection and analysis of failed login attempts.
 - `Krawl <https://github.com/BlessedRebuS/Krawl>`_ - Web deception server that creates fake vulnerable applications to trap crawlers and attackers.
 - `Log4Pot <https://github.com/thomaspatzke/Log4Pot>`_ - A honeypot for the Log4Shell vulnerability (CVE-2021-44228).
+- `NemesIIS Honeypot <https://github.com/gncnpk/nemesiis-honeypot>`_ - Low-interaction honeypot emulating Windows IIS 10.0 that logs NemesIIS (CVE-2026-142748), IIS2Bleed and related exploitation attempts.
 - `Nodepot <https://github.com/schmalle/Nodepot>`_ - A nodejs web application honeypot.
+- `OpenAIPot <https://github.com/referefref/OpenAIPot>`_ - OpenAI API compatible honeypot gateway that detects the use of lure API keys, logs attackers and answers them with deceptive content.
 - `Phpmyadmin_honeypot <https://github.com/gfoss/phpmyadmin_honeypot>`_ - A simple and effective phpMyAdmin honeypot.
 - `Servletpot <https://github.com/schmalle/servletpot>`_ - Web application Honeypot.
 - `Shadow Daemon <https://shadowd.zecure.org>`_ - A modular Web Application Firewall / High-Interaction Honeypot for PHP, Perl & Python apps.
@@ -529,6 +532,7 @@ Web Applications
 - `TuringPot <https://github.com/tracebit-com/turingpot>`_ - Web honeypot that spots autonomous AI offensive agents by timing how fast visitors solve its puzzles, logging source IPs and JA4 fingerprints.
 - `Wordpot <https://github.com/gbrindisi/wordpot>`_ - A WordPress Honeypot.
 - `Wp-smart-honeypot <https://github.com/freak3dot/wp-smart-honeypot>`_ - WordPress plugin to reduce comment spam with a smarter honeypot.
+- `sanadamaru <https://github.com/mamorune-com/sanadamaru>`_ - Dependency-free honeypot middleware for Python ASGI and WSGI web apps that serves decoy paths with marked bait keys and logs whoever touches them.
 
 Malware Analysis
 ================
@@ -757,7 +761,7 @@ OSINT
 - `ScrapedIn <https://github.com/dchrastil/ScrapedIn>`_ - Scrapes LinkedIn without API restrictions for reconnaissance.
 - `Seekr <https://github.com/seekr-osint/seekr>`_ - Multi-purpose OSINT toolkit with a web interface.
 - `Sherlock <https://github.com/sherlock-project/sherlock>`_ - Hunts down social media accounts by username across hundreds of sites.
-- `Shodan CLI <https://cli.shodan.io>`_ - Official Python library and command-line client for the Shodan search engine.
+- `Shodan CLI <https://help.shodan.io/command-line-interface/0-installation>`_ - Official Python library and command-line client for the Shodan search engine.
 - `Shodan-seeker <https://github.com/laincode/shodan-seeker>`_ - Command-line tool using Shodan API. Generates and downloads CSV results, diffing of historic scanning results, alerts and monitoring of specific ports/IPs, etc.
 - `Sn0int <https://github.com/kpcyrd/sn0int>`_ - Semi-automatic OSINT framework and package manager.
 - `Snoop <https://github.com/snooppr/snoop>`_ - OSINT tool that searches usernames across thousands of websites.
@@ -824,6 +828,7 @@ Active Directory
 - `RustHound <https://github.com/NH-RED-TEAM/RustHound>`_ - Active Directory data ingestor for BloodHound written in Rust.
 - `SCCMHunter <https://github.com/garrettfoster13/sccmhunter>`_ - Finds, profiles and attacks SCCM assets in an Active Directory domain.
 - `Sam-the-admin <https://github.com/WazeHell/sam-the-admin>`_ - Exploiting CVE-2021-42278 and CVE-2021-42287 to impersonate DA from standard domain user.
+- `Sharefinder <https://github.com/vflame6/sharefinder>`_ - Enumerates SMB shares, permissions and files across Active Directory domains and forests with null, guest or authenticated sessions.
 - `SharpDomainSpray <https://github.com/HunnicCyber/SharpDomainSpray>`_ - Basic password spraying tool for internal tests and red teaming.
 - `SharpHound <https://github.com/SpecterOps/SharpHound>`_ - C# Data Collector for BloodHound
 - `SharpShares <https://github.com/mitchmoser/SharpShares>`_ - Enumerates accessible network shares in a domain.
@@ -1191,6 +1196,7 @@ Mobile
 
 - `AFE <https://github.com/appknox/AFE>`_ - Android Framework for Exploitation, is a framework for exploiting android based devices.
 - `APKLeaks <https://github.com/dwisiswant0/apkleaks>`_ - Scans APK files for URIs, endpoints and secrets.
+- `APKd <https://github.com/ryptozee/apkd>`_ - Downloads free Google Play apps as original APKs or split bundles without a Google account, verifying each APK against the SHA-256 reported by Play.
 - `AndroBugs <https://github.com/AndroBugs/AndroBugs_Framework>`_ - An efficient Android vulnerability scanner that helps developers or hackers find potential security vulnerabilities in Android applications.
 - `Android-vts <https://github.com/AndroidVTS/android-vts>`_ - Android Vulnerability Test Suite - In the spirit of open data collection, and with the help of the community, let's take a pulse on the state of Android security.
 - `Apk-mitm <https://github.com/shroudedcode/apk-mitm>`_ - A CLI application that automatically prepares Android APK files for HTTPS inspection. Inspecting a mobile app's HTTPS traffic using a proxy is probably the easiest way to figure out how it works. However, with the Network Security Configuration introduced in Android 7 and app developers trying to prevent MITM attacks using certificate pinning, getting an app to work with an HTTPS proxy has become quite tedious.
@@ -1231,6 +1237,7 @@ Password Cracking
 - `Bopscrk <https://github.com/r3nt0n/bopscrk>`_ - Generates targeted wordlists.
 - `BozoCrack <https://github.com/juuso/BozoCrack>`_ - A silly & effective MD5 cracker in Ruby.
 - `Bruteforce-wallet <https://github.com/glv2/bruteforce-wallet>`_ - Brute forces the password of encrypted cryptocurrency wallet files.
+- `Bruter <https://github.com/vflame6/bruter>`_ - Network login brute-forcer for 56 protocols, driven by Nmap, Nessus and Nexpose output, with default-credential and misconfiguration checks.
 - `CUPP <https://github.com/Mebus/cupp>`_ - Common User Passwords Profiler: builds wordlists from information about the target.
 - `CeWL <https://github.com/digininja/CeWL>`_ - Custom word list generator that spiders a website.
 - `Common-substr <https://github.com/SensePost/common-substr>`_ - Simple awk script to extract the most common substrings from an input text. Built for password cracking.
@@ -1549,12 +1556,12 @@ Vulnerability Scanning
 - `LLM Attacks <https://github.com/llm-attacks/llm-attacks>`_ - Universal and transferable adversarial attacks on aligned language models.
 - `Log4jscanlinux <https://github.com/Qualys/log4jscanlinux>`_ - This shell script intends to collect necessary details and help detect CVE-2021-44228 and CVE-2021-45046 vulnerabilities reported in Log4j.
 - `Log4jscanwin <https://github.com/Qualys/log4jscanwin>`_ - The Log4jScanner.exe utility helps to detect CVE-2021-44228 and CVE-2021-45046 vulnerabilities. The utility will scan the entire hard drive(s) including archives (and nested JARs) for the Java class that indicates the Java application contains a vulnerable log4j library. The utility will output its results to a console.
-- `Lonkero <https://github.com/bountyyfi/lonkero>`_ - Modular web and attack surface vulnerability scanner written in Rust.
 - `Nessus <http://www.tenable.com/products/nessus-vulnerability-scanner>`_ - Vulnerability, configuration, and compliance assessment.
 - `Nexpose <https://www.rapid7.com/products/nexpose/>`_ - Vulnerability Management & Risk Management Software.
 - `Nmap-vulners <https://github.com/vulnersCom/nmap-vulners>`_ - Nmap NSE script that maps detected services to CVEs and known exploits.
 - `Nuclei <https://github.com/projectdiscovery/nuclei>`_ - Fast template-based vulnerability scanner with thousands of community templates for CVEs, misconfigurations and exposures.
 - `Nuclei Templates <https://github.com/projectdiscovery/nuclei-templates>`_ - Community-curated templates that drive the Nuclei vulnerability scanner.
+- `OniOps <https://github.com/ares-369/oniops>`_ - Self-hosted AI red-team framework that orchestrates tools such as Nmap, Nuclei and ffuf within a locked scope, verifies findings against real responses and retests them without an LLM.
 - `OpenVAS <http://www.openvas.org>`_ - Open Source vulnerability scanner and manager.
 - `Pentest-Swarm-AI <https://github.com/Armur-Ai/Pentest-Swarm-AI>`_ - Autonomous AI pentester: a swarm of recon, exploit and report agents for web apps and APIs.
 - `Promptfoo <https://github.com/promptfoo/promptfoo>`_ - Tests and red teams LLM applications: prompts, agents and RAG pipelines.
@@ -1679,6 +1686,7 @@ Web
 - `Ratproxy <https://code.google.com/archive/p/ratproxy/>`_ - A semi-automated, largely passive web application security audit tool, optimized for an accurate and sensitive detection, and automatic annotation, of potential problems.
 - `RecurseBuster <https://github.com/C-Sto/recursebuster>`_ - Rapid content discovery tool for recursively querying webservers, handy in pentesting and web application assessments.
 - `Relative-url-extractor <https://github.com/jobertabma/relative-url-extractor>`_ - A small tool that extracts relative URLs from a file.
+- `Rust Suite <https://github.com/BobongKu/rust-suite>`_ - Native intercepting proxy workbench for HTTP, WebSocket and non-HTTP TCP protocols, with gRPC/Protobuf and MQTT dissection.
 - `SPartan <https://github.com/sensepost/SPartan>`_ - Frontpage and Sharepoint fingerprinting and attack tool.
 - `SQLMap <http://sqlmap.org>`_ - Automatic SQL injection and database takeover tool.
 - `SQLNinja <http://sqlninja.sourceforge.net/>`_ - SQL Server injection & takeover tool.
@@ -1730,6 +1738,7 @@ Web
 - `Zed Attack Proxy (ZAP) <https://www.zaproxy.org/>`_ - The OWASP ZAP core project.
 - `ezXSS <https://github.com/ssl/ezXSS>`_ - Blind cross-site scripting testing platform.
 - `getJS <https://github.com/003random/getJS>`_ - Fetches all JavaScript files of a website.
+- `isitcooked <https://github.com/ukraine/isitcooked>`_ - Passive pre-launch security check of a website: HTTPS and security headers, SPF/DMARC records and exposed .env, .git and source map files.
 - `jSQL Injection <https://github.com/ron190/jsql-injection>`_ - Java application for automatic SQL injection.
 - `x8-Burp <https://github.com/Impact-I/x8-Burp>`_ - Hidden parameters discovery suite wrapper.
 - `xnLinkFinder <https://github.com/xnl-h4ck3r/xnLinkFinder>`_ - Discovers endpoints, parameters and secrets, and builds a target-specific wordlist.
@@ -1791,7 +1800,7 @@ Privacy and Anonymity
 - `Tor <https://www.torproject.org>`_ - The free software for enabling onion routing online anonymity.
 - `Toriptables2 <https://github.com/ruped24/toriptables2>`_ - A python script alternative to Nipe. Makes Tor Network your default gateway.
 - `USBKill <https://github.com/hephaest0s/usbkill>`_ - Anti-forensic kill-switch that shuts down the computer when a USB port changes.
-- `VeraCrypt <https://www.veracrypt.fr>`_ - Disk encryption software based on TrueCrypt.
+- `VeraCrypt <https://veracrypt.io/>`_ - Disk encryption software based on TrueCrypt.
 - `WindowsSpyBlocker <https://github.com/crazy-max/WindowsSpyBlocker>`_ - Blocks spying and tracking on Windows.
 - `WireGuard <https://www.wireguard.com>`_ - Fast, modern VPN protocol and implementation.
 
@@ -1843,6 +1852,7 @@ Binary Analysis
 - `Unlinker <https://github.com/jonwil/unlinker>`_ - Unlinker is a tool that can rip functions out of Visual C++ compiled binaries and produce Visual C++ COFF object files.
 - `Vivisect <https://github.com/vivisect/vivisect>`_ - Python static analysis and reverse engineering framework.
 - `WinObjEx64 <https://github.com/hfiref0x/WinObjEx64>`_ - Windows Object Explorer for kernel objects.
+- `XRef <https://xrefcode.com>`_ - Fast reverse engineering tool for ELF, Mach-O, PE and .NET binaries with cross-references, call graphs, pseudo-C decompilation and JSON/MCP output for agents.
 - `Xyntia <https://github.com/binsec/xyntia>`_ - A standalone tool which takes I/O example as input and synthesize a corresponding expression. Still, in practice, you do not want to give these I/O examples by hand. Thus we give scripts to automatically sample them from a given binary.
 - `angr Management <https://github.com/angr/angr-management>`_ - Official GUI for angr.
 
@@ -1882,7 +1892,7 @@ Bytecode and Mobile
 - `MARA Framework <https://github.com/xtiankisutsa/MARA_Framework>`_ - A Mobile Application Reverse engineering and Analysis Framework.
 - `MegaDumper <https://github.com/CodeCracker-Tools/MegaDumper>`_ - Dump native and .NET assemblies.
 - `PScout <http://pscout.csl.toronto.edu>`_ - Analyzing the Android Permission Specification.
-- `Procyon <https://bitbucket.org/mstrobel/procyon>`_ - A modern open-source Java decompiler.
+- `Procyon <https://github.com/mstrobel/procyon>`_ - A modern open-source Java decompiler.
 - `PyInstxtractor <https://github.com/extremecoders-re/pyinstxtractor>`_ - Extracts the contents of PyInstaller generated executables.
 - `RABCDAsm <https://github.com/CyberShadow/RABCDAsm>`_ - Robust ABC (ActionScript Bytecode) [Dis-]Assembler.
 - `Recaf <https://github.com/Col-E/Recaf>`_ - Modern Java bytecode editor and decompiler front end.
@@ -1894,7 +1904,7 @@ Bytecode and Mobile
 - `Swiffas <https://github.com/ahixon/swiffas>`_ - SWF parser and AVM2 (Actionscript 3) bytecode parser.
 - `Uncompyle <https://github.com/gstarnberger/uncompyle>`_ - Decompile Python 2.7 binaries (.pyc).
 - `Uncompyle6 <https://github.com/rocky/python-uncompyle6>`_ - Cross-version Python bytecode decompiler.
-- `Xxxswf <https://bitbucket.org/Alexander_Hanel/xxxswf>`_ - A Python script for analyzing Flash files.
+- `Xxxswf <https://github.com/alexander-hanel/xxxswf>`_ - A Python script for analyzing Flash files.
 
 Debuggers
 ---------
@@ -1908,7 +1918,6 @@ Debuggers
 - `Gdb-dashboard <https://github.com/cyrus-and/gdb-dashboard>`_ - Modular visual interface for GDB in Python.
 - `Gdbgui <https://github.com/cs01/gdbgui>`_ - Browser-based frontend to GDB for C, C++, Go, Rust and Fortran.
 - `Gdbstub <https://github.com/mborgerson/gdbstub>`_ - A simple, dependency-free GDB stub that can be easily dropped in to your project.
-- `Immunity Debugger <http://debugger.immunityinc.com/>`_ - A powerful new way to write exploits and analyze malware.
 - `Lisa.py <https://github.com/ant4g0nist/lisa.py>`_ - LLDB helper commands for exploit development, with MCP integration.
 - `OllyDbg <http://www.ollydbg.de>`_ - An x86 debugger that emphasizes binary code analysis.
 - `PEDA <https://github.com/longld/peda>`_ - Python Exploit Development Assistance for GDB.
@@ -2173,6 +2182,7 @@ Vulnerable Applications
 - `OWASP WrongSecrets <https://github.com/OWASP/wrongsecrets>`_ - With this app, we have packed various ways of how to not store your secrets. These can help you to realize whether your secret management is ok. The challenge is to find all the different secrets by means of various tools and techniques.
 - `OWASP-SKF <https://github.com/blabla1337/skf-flask>`_ - The OWASP Security Knowledge Framework is an open source web application that explains secure coding principles in multiple programming languages.
 - `OopsSec Store <https://github.com/kOaDT/oss-oopssec-store>`_ - Deliberately vulnerable Next.js e-commerce for web security training and CTF use.
+- `Ratchet Station <https://ratchetstation.dev>`_ - Deliberately vulnerable web app with OWASP Top 10 flags that is patched and hardened after every captured flag, runnable locally with Docker.
 - `RopeyTasks <https://github.com/continuumsecurity/RopeyTasks>`_ - Deliberately vulnerable web application.
 - `Security Ninjas <https://hub.docker.com/r/opendns/security-ninjas/>`_ - An Open Source Application Security Training Program.
 - `ServerlessGoat <https://github.com/OWASP/Serverless-Goat>`_ - Deliberately vulnerable serverless application by OWASP.
@@ -2181,7 +2191,7 @@ Vulnerable Applications
 - `Vulhub <https://github.com/vulhub/vulhub>`_ - Pre-built vulnerable environments based on Docker Compose for hundreds of CVEs.
 - `Vulnerability as a service: Heartbleed <https://hub.docker.com/r/hmlio/vaas-cve-2014-0160/>`_ - Vulnerability as a Service: CVE 2014-0160.
 - `Vulnerability as a service: Shellshock <https://hub.docker.com/r/hmlio/vaas-cve-2014-6271/>`_ - Vulnerability as a Service: CVE 2014-6271.
-- `Vulnerable WordPress Installation <https://hub.docker.com/r/wpscanteam/vulnerablewordpress/>`_ - Vulnerable WordPress Installation.
+- `Vulnerable WordPress Installation <https://github.com/wpscanteam/VulnerableWordpress>`_ - Vulnerable WordPress Installation.
 - `Vulnerable-mcp-servers-lab <https://github.com/appsecco/vulnerable-mcp-servers-lab>`_ - A collection of servers which are deliberately vulnerable to learn Pentesting MCP Servers.
 - `WackoPicko <https://github.com/adamdoupe/WackoPicko>`_ - A vulnerable web application used to test web application vulnerability scanners.
 - `Xvwa <https://github.com/s4n7h0/xvwa>`_ - XVWA is a badly coded web application written in PHP/MySQL that helps security enthusiasts to learn application security.

@@ -706,9 +706,6 @@
 [submodule "Reverse Engineering/RABCDAsm"]
 	path = Reverse Engineering/Bytecode and Mobile/RABCDAsm
 	url = https://github.com/CyberShadow/RABCDAsm.git
-[submodule "Reverse Engineering/xxxswf"]
-	path = Reverse Engineering/Bytecode and Mobile/xxxswf
-	url = https://bitbucket.org/Alexander_Hanel/xxxswf.git
 [submodule "Malware/Honeypot/elastichoney"]
 	path = Honeypot/Network Services/elastichoney
 	url = https://github.com/jordan-wright/elastichoney.git
@@ -2368,9 +2365,6 @@
 [submodule "Penetration Testing/Post Exploitation/creddump"]
 	path = Penetration Testing/Credential Access/creddump
 	url = https://github.com/moyix/creddump.git
-[submodule "Reverse Engineering/procyon"]
-	path = Reverse Engineering/Bytecode and Mobile/procyon
-	url = https://bitbucket.org/mstrobel/procyon.git
 [submodule "Reverse Engineering/radare2"]
 	path = Reverse Engineering/Disassemblers and Decompilers/radare2
 	url = https://github.com/radareorg/radare2.git
@@ -4561,9 +4555,6 @@
 [submodule "Penetration Testing/Vulnerability Scanning/llm-attacks"]
 	path = Penetration Testing/Vulnerability Scanning/llm-attacks
 	url = https://github.com/llm-attacks/llm-attacks.git
-[submodule "Penetration Testing/Vulnerability Scanning/lonkero"]
-	path = Penetration Testing/Vulnerability Scanning/lonkero
-	url = https://github.com/bountyyfi/lonkero.git
 [submodule "Penetration Testing/Vulnerability Scanning/nmap-vulners"]
 	path = Penetration Testing/Vulnerability Scanning/nmap-vulners
 	url = https://github.com/vulnersCom/nmap-vulners.git
@@ -5356,3 +5347,54 @@
 [submodule "Training and Labs/Lab Builders/range42"]
 	path = Training and Labs/Lab Builders/range42
 	url = https://github.com/range42/range42.git
+[submodule "Honeypot/Network Services/cupspot-2024-47177"]
+	path = Honeypot/Network Services/cupspot-2024-47177
+	url = https://github.com/referefref/cupspot-2024-47177.git
+[submodule "Honeypot/Network Services/ssh-honey-gateway"]
+	path = Honeypot/Network Services/ssh-honey-gateway
+	url = https://github.com/referefref/ssh-honey-gateway.git
+[submodule "Honeypot/Platforms and Analysis/sinon"]
+	path = Honeypot/Platforms and Analysis/sinon
+	url = https://github.com/referefref/sinon.git
+[submodule "Honeypot/Web Applications/nemesiis-honeypot"]
+	path = Honeypot/Web Applications/nemesiis-honeypot
+	url = https://github.com/gncnpk/nemesiis-honeypot.git
+[submodule "Honeypot/Web Applications/OpenAIPot"]
+	path = Honeypot/Web Applications/OpenAIPot
+	url = https://github.com/referefref/OpenAIPot.git
+[submodule "Honeypot/Web Applications/sanadamaru"]
+	path = Honeypot/Web Applications/sanadamaru
+	url = https://github.com/mamorune-com/sanadamaru.git
+[submodule "Penetration Testing/Active Directory/sharefinder"]
+	path = Penetration Testing/Active Directory/sharefinder
+	url = https://github.com/vflame6/sharefinder.git
+[submodule "Penetration Testing/Mobile/apkd"]
+	path = Penetration Testing/Mobile/apkd
+	url = https://github.com/ryptozee/apkd.git
+[submodule "Penetration Testing/Password Cracking/bruter"]
+	path = Penetration Testing/Password Cracking/bruter
+	url = https://github.com/vflame6/bruter.git
+[submodule "Penetration Testing/Vulnerability Scanning/oniops"]
+	path = Penetration Testing/Vulnerability Scanning/oniops
+	url = https://github.com/ares-369/oniops.git
+[submodule "Penetration Testing/Web/isitcooked"]
+	path = Penetration Testing/Web/isitcooked
+	url = https://github.com/ukraine/isitcooked.git
+[submodule "Penetration Testing/Web/rust-suite"]
+	path = Penetration Testing/Web/rust-suite
+	url = https://github.com/BobongKu/rust-suite.git
+[submodule "Reverse Engineering/Binary Analysis/xref"]
+	path = Reverse Engineering/Binary Analysis/xref
+	url = https://github.com/alex09x/xref.git
+[submodule "Training and Labs/Vulnerable Applications/ratchet-station"]
+	path = Training and Labs/Vulnerable Applications/ratchet-station
+	url = https://github.com/Curtis-Thomas/ratchet-station.git
+[submodule "Reverse Engineering/Bytecode and Mobile/procyon"]
+	path = Reverse Engineering/Bytecode and Mobile/procyon
+	url = https://github.com/mstrobel/procyon.git
+[submodule "Reverse Engineering/Bytecode and Mobile/xxxswf"]
+	path = Reverse Engineering/Bytecode and Mobile/xxxswf
+	url = https://github.com/alexander-hanel/xxxswf.git
+[submodule "Training and Labs/Vulnerable Applications/VulnerableWordpress"]
+	path = Training and Labs/Vulnerable Applications/VulnerableWordpress
+	url = https://github.com/wpscanteam/VulnerableWordpress.git
