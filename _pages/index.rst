@@ -1645,6 +1645,7 @@ Web
 - `Hakrawler <https://github.com/hakluke/hakrawler>`_ - Fast web crawler to discover endpoints and assets in a web application.
 - `Hetty <https://github.com/dstotijn/hetty>`_ - HTTP toolkit for security research: intercepting proxy, request history and manual testing.
 - `Http2smugl <https://github.com/neex/http2smugl>`_ - Detects and exploits HTTP request smuggling via HTTP/2 to HTTP/1.1 conversion.
+- `IDORacle <https://github.com/aniketatgithub/idoracle>`_ - Canary-confirmed BOLA/IDOR testing for your own API: replays one test user's access as another and reports only leaks proven by a planted canary, with minimal repros.
 - `InQL <https://github.com/doyensec/inql>`_ - Burp Suite extension for GraphQL security testing: introspection, query generation and attacks.
 - `Interactsh <https://github.com/projectdiscovery/interactsh>`_ - Out-of-band interaction server and client to detect blind vulnerabilities through DNS, HTTP and SMTP callbacks.
 - `JSONBee <https://github.com/zigoo0/JSONBee>`_ - Ready to use JSONP endpoints to bypass content security policies.
