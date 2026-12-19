@@ -1678,6 +1678,7 @@ Web
 - `Param Miner <https://github.com/PortSwigger/param-miner>`_ - Burp Suite extension that finds hidden, unlinked parameters, useful for web cache poisoning.
 - `ParamSpider <https://github.com/devanshbatham/ParamSpider>`_ - Mines URLs with parameters from web archives for bug hunting and fuzzing.
 - `PayloadsAllTheThings <https://github.com/swisskyrepo/PayloadsAllTheThings>`_ - A list of useful payloads and bypass for Web Application Security and Pentest/CTF.
+- `Pentool <https://github.com/DrXOps/pentool>`_ - Terminal TUI for web pentesting: intercepting proxy, repeater, intruder, vulnerability scanner and reconnaissance.
 - `Php-jpeg-injector <https://github.com/dlegs/php-jpeg-injector>`_ - Injects php payloads into jpeg images.
 - `Proxyman <https://github.com/ProxymanApp/Proxyman>`_ - Modern. Native. Delightful Web Debugging Proxy for macOS, iOS, and Android.
 - `PwnFox <https://github.com/yeswehack/PwnFox>`_ - Firefox and Burp extension with tools for security audits.
