@@ -5398,3 +5398,6 @@
 [submodule "Training and Labs/Vulnerable Applications/VulnerableWordpress"]
 	path = Training and Labs/Vulnerable Applications/VulnerableWordpress
 	url = https://github.com/wpscanteam/VulnerableWordpress.git
+[submodule "Penetration Testing/Reporting/PentestOrbit"]
+	path = Penetration Testing/Reporting/PentestOrbit
+	url = https://github.com/2chil/PentestOrbit.git

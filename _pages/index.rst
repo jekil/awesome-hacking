@@ -1479,6 +1479,7 @@ Reporting
 - `Dradis <https://dradis.com/ce/>`_ - Colllaboration and reporting for IT Security teams.
 - `Faraday <http://www.faradaysec.com>`_ - Collaborative Penetration Test and Vulnerability Management Platform.
 - `Ghostwriter <https://github.com/GhostManager/Ghostwriter>`_ - Project management and reporting engine for red teams.
+- `PentestOrbit <https://pentestorbit.runlocaltools.com/>`_ - Browser-local pen-test report builder with CVSS 3.1/4.0 scoring, CWE/OWASP mapping, evidence screenshots and print-to-PDF/Markdown export. Free core, one-time $29 Pro license.
 - `PwnDoc <https://github.com/pwndoc/pwndoc>`_ - A pentest reporting application making it simple and easy to write your findings and generate a customizable Docx report. The main goal is to have more time to Pwn and less time to Doc by mutualizing data like vulnerabilities between users.
 - `SysReptor <https://github.com/Syslifters/sysreptor>`_ - Customizable pentest reporting platform.
 - `VECTR <https://github.com/SecurityRiskAdvisors/VECTR>`_ - A tool that facilitates tracking of your red and blue team testing activities to measure detection and prevention capabilities across different attack scenarios.
